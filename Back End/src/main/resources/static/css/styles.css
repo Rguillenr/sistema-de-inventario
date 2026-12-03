@@ -1,0 +1,8 @@
+/* Compatibilidad: estilos repartidos por responsabilidad y cargados en orden. */
+@import url("./tokens.css");
+@import url("./shell.css");
+@import url("./dashboard.css");
+@import url("./components.css");
+@import url("./production.css");
+@import url("./forms.css");
+@import url("./responsive.css");

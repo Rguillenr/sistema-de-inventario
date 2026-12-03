@@ -1,0 +1,2316 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - complementary [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - generic [ref=f2e5]: HRG
+        - generic [ref=f2e7]:
+          - strong [ref=f2e8]: HRG Construmet
+          - text: Gestión de planta
+      - generic [ref=f2e9]: PRINCIPAL
+      - link "⌂ Principal" [ref=f2e10] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e11]: ⌂
+        - text: Principal
+      - generic [ref=f2e12]: COMERCIAL
+      - link "☰ Pedidos" [ref=f2e13] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e14]: ☰
+        - text: Pedidos
+      - generic [ref=f2e15]: CATÁLOGOS
+      - link "▦ Productos" [ref=f2e16] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e17]: ▦
+        - text: Productos
+      - link "♚ Clientes" [ref=f2e18] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e19]: ♚
+        - text: Clientes
+      - link "⚖ Proveedores" [ref=f2e20] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e21]: ⚖
+        - text: Proveedores
+      - generic [ref=f2e22]: ABASTECIMIENTO
+      - link "🛒 Compras" [ref=f2e23] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e24]: 🛒
+        - text: Compras
+      - generic [ref=f2e25]: ALMACÉN
+      - link "▤ Inventario de almacén" [ref=f2e26] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e27]: ▤
+        - text: Inventario de almacén
+      - link "≡ Registro de inventario" [ref=f2e28] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e29]: ≡
+        - text: Registro de inventario
+      - generic [ref=f2e30]: PRODUCCIÓN
+      - link "□ Planes y órdenes (PMP)" [ref=f2e31] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e32]: □
+        - text: Planes y órdenes (PMP)
+      - link "▤ Inventario de producción" [ref=f2e33] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e34]: ▤
+        - text: Inventario de producción
+      - link "≡ Registros de producción" [ref=f2e35] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e36]: ≡
+        - text: Registros de producción
+      - generic [ref=f2e37]: RECURSOS HUMANOS
+      - link "♕ Trabajadores" [ref=f2e38] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e39]: ♕
+        - text: Trabajadores
+      - generic [ref=f2e40]: ADMINISTRACIÓN
+      - link "⚙ Gestión de usuarios" [ref=f2e41] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e42]: ⚙
+        - text: Gestión de usuarios
+      - generic [ref=f2e43]: ANÁLISIS
+      - link "▥ Reportes" [ref=f2e44] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e45]: ▥
+        - text: Reportes
+      - link "⇥ Salir" [ref=f2e47] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f2e48]: ⇥
+        - text: Salir
+    - generic [ref=f2e49]:
+      - banner [ref=f2e50]:
+        - generic [ref=f2e51]:
+          - heading "Catálogo de Productos" [level=1] [ref=f2e5984]
+          - generic [ref=f2e53]: Estructuras fabricadas, componentes BOM y tiempos estándar
+        - generic [ref=f2e54]:
+          - generic [ref=f2e55]: Backend Conectado (MySQL 8.4)
+          - button "Actualizar datos" [ref=f2e56] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f2e57]: ↻
+          - generic [ref=f2e59]:
+            - generic [ref=f2e60]: RA
+            - generic [ref=f2e61]:
+              - strong [ref=f2e62]: ROBERTO ALEXI CLEMENTE CEPEDA
+              - text: ADMIN
+      - main [ref=f2e63]:
+        - generic [ref=f2e64]:
+          - generic [ref=f2e5985]:
+            - generic [ref=f2e5993]:
+              - heading "Catálogo de Productos Fabricados" [level=2] [ref=f2e5994]
+              - paragraph [ref=f2e5995]: Estructuras metalmecánicas, lista de materiales (BOM) y tiempos de fabricación.
+            - button "+ Nuevo producto" [ref=f2e5996] [cursor=pointer]
+          - generic [ref=f2e5997]:
+            - generic [ref=f2e5998]:
+              - heading "Productos registrados (110)" [level=3] [ref=f2e5999]
+              - searchbox "Buscar por SKU, nombre o rubro…" [ref=f2e6001]
+            - table [ref=f2e6003]:
+              - rowgroup [ref=f2e6004]:
+                - row [ref=f2e6005]:
+                  - columnheader "SKU" [ref=f2e6006]
+                  - columnheader "Producto" [ref=f2e6007]
+                  - columnheader "Rubro / Tipo" [ref=f2e6008]
+                  - columnheader "BOM / Plano" [ref=f2e6009]
+                  - columnheader "Costo producción" [ref=f2e6010]
+                  - columnheader "Acciones" [ref=f2e6011]
+              - rowgroup [ref=f2e6012]:
+                - row [ref=f2e6013]:
+                  - cell [ref=f2e6014]:
+                    - strong [ref=f2e6015]: ARO-CARRT
+                  - cell [ref=f2e6016]:
+                    - button "ARO DE CARRETILLA" [ref=f2e6017] [cursor=pointer]
+                  - cell "CONSTRUCCIÓN CARGA" [ref=f2e6018]:
+                    - text: CONSTRUCCIÓN
+                    - generic [ref=f2e6019]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e6020]':
+                    - generic [ref=f2e6021]: "BOM: —"
+                    - generic [ref=f2e6022]: "Plano: —"
+                  - cell "ARO-CARRT S/ 871.65" [ref=f2e6023]:
+                    - generic [ref=f2e6024]:
+                      - strong [ref=f2e6025]: ARO-CARRT
+                      - generic [ref=f2e6026]: S/ 871.65
+                  - cell [ref=f2e6027]:
+                    - button "Detalle" [ref=f2e6028] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6029] [cursor=pointer]
+                    - button "Editar" [ref=f2e6030] [cursor=pointer]
+                    - button "Baja" [ref=f2e6031] [cursor=pointer]
+                - row [ref=f2e6032]:
+                  - cell [ref=f2e6033]:
+                    - strong [ref=f2e6034]: BALD-MIN
+                  - cell [ref=f2e6035]:
+                    - button "BALDE MINERAL" [ref=f2e6036] [cursor=pointer]
+                  - cell "CONSTRUCCIÓN CARGA" [ref=f2e6037]:
+                    - text: CONSTRUCCIÓN
+                    - generic [ref=f2e6038]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e6039]':
+                    - generic [ref=f2e6040]: "BOM: —"
+                    - generic [ref=f2e6041]: "Plano: —"
+                  - cell "BALD-MIN S/ 475.89" [ref=f2e6042]:
+                    - generic [ref=f2e6043]:
+                      - strong [ref=f2e6044]: BALD-MIN
+                      - generic [ref=f2e6045]: S/ 475.89
+                  - cell [ref=f2e6046]:
+                    - button "Detalle" [ref=f2e6047] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6048] [cursor=pointer]
+                    - button "Editar" [ref=f2e6049] [cursor=pointer]
+                    - button "Baja" [ref=f2e6050] [cursor=pointer]
+                - row [ref=f2e6051]:
+                  - cell [ref=f2e6052]:
+                    - strong [ref=f2e6053]: BALD-WIN
+                  - cell [ref=f2e6054]:
+                    - button "BALDE DE WINCHE" [ref=f2e6055] [cursor=pointer]
+                  - cell "CONSTRUCCIÓN CARGA" [ref=f2e6056]:
+                    - text: CONSTRUCCIÓN
+                    - generic [ref=f2e6057]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e6058]':
+                    - generic [ref=f2e6059]: "BOM: —"
+                    - generic [ref=f2e6060]: "Plano: —"
+                  - cell "BALD-WIN S/ 1,127.70" [ref=f2e6061]:
+                    - generic [ref=f2e6062]:
+                      - strong [ref=f2e6063]: BALD-WIN
+                      - generic [ref=f2e6064]: S/ 1,127.70
+                  - cell [ref=f2e6065]:
+                    - button "Detalle" [ref=f2e6066] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6067] [cursor=pointer]
+                    - button "Editar" [ref=f2e6068] [cursor=pointer]
+                    - button "Baja" [ref=f2e6069] [cursor=pointer]
+                - row [ref=f2e6070]:
+                  - cell [ref=f2e6071]:
+                    - strong [ref=f2e6072]: BAS-MAK
+                  - cell [ref=f2e6073]:
+                    - button "BASE DE CAPACITACIÓN MAKITA" [ref=f2e6074] [cursor=pointer]
+                  - cell "INDUSTRIA BASE" [ref=f2e6075]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e6076]: BASE
+                  - 'cell "BOM: — Plano: —" [ref=f2e6077]':
+                    - generic [ref=f2e6078]: "BOM: —"
+                    - generic [ref=f2e6079]: "Plano: —"
+                  - cell "BAS-MAK S/ 227.34" [ref=f2e6080]:
+                    - generic [ref=f2e6081]:
+                      - strong [ref=f2e6082]: BAS-MAK
+                      - generic [ref=f2e6083]: S/ 227.34
+                  - cell [ref=f2e6084]:
+                    - button "Detalle" [ref=f2e6085] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6086] [cursor=pointer]
+                    - button "Editar" [ref=f2e6087] [cursor=pointer]
+                    - button "Baja" [ref=f2e6088] [cursor=pointer]
+                - row [ref=f2e6089]:
+                  - cell [ref=f2e6090]:
+                    - strong [ref=f2e6091]: BAS-VIB
+                  - cell [ref=f2e6092]:
+                    - button "BASE VIBRADORA" [ref=f2e6093] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e6094]:
+                    - text: MINERIA
+                    - generic [ref=f2e6095]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6096]':
+                    - generic [ref=f2e6097]: "BOM: —"
+                    - generic [ref=f2e6098]: "Plano: —"
+                  - cell "BAS-VIB S/ 262.08" [ref=f2e6099]:
+                    - generic [ref=f2e6100]:
+                      - strong [ref=f2e6101]: BAS-VIB
+                      - generic [ref=f2e6102]: S/ 262.08
+                  - cell [ref=f2e6103]:
+                    - button "Detalle" [ref=f2e6104] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6105] [cursor=pointer]
+                    - button "Editar" [ref=f2e6106] [cursor=pointer]
+                    - button "Baja" [ref=f2e6107] [cursor=pointer]
+                - row [ref=f2e6108]:
+                  - cell [ref=f2e6109]:
+                    - strong [ref=f2e6110]: BAS-VUL
+                  - cell [ref=f2e6111]:
+                    - button "BASE VULCANIZADORA" [ref=f2e6112] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e6113]:
+                    - text: MINERIA
+                    - generic [ref=f2e6114]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6115]':
+                    - generic [ref=f2e6116]: "BOM: —"
+                    - generic [ref=f2e6117]: "Plano: —"
+                  - cell "BAS-VUL S/ 882.80" [ref=f2e6118]:
+                    - generic [ref=f2e6119]:
+                      - strong [ref=f2e6120]: BAS-VUL
+                      - generic [ref=f2e6121]: S/ 882.80
+                  - cell [ref=f2e6122]:
+                    - button "Detalle" [ref=f2e6123] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6124] [cursor=pointer]
+                    - button "Editar" [ref=f2e6125] [cursor=pointer]
+                    - button "Baja" [ref=f2e6126] [cursor=pointer]
+                - row [ref=f2e6127]:
+                  - cell [ref=f2e6128]:
+                    - strong [ref=f2e6129]: BAS-YT
+                  - cell [ref=f2e6130]:
+                    - button "BASE YT" [ref=f2e6131] [cursor=pointer]
+                  - cell "INDUSTRIA BASE" [ref=f2e6132]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e6133]: BASE
+                  - 'cell "BOM: — Plano: —" [ref=f2e6134]':
+                    - generic [ref=f2e6135]: "BOM: —"
+                    - generic [ref=f2e6136]: "Plano: —"
+                  - cell "BAS-YT S/ 793.79" [ref=f2e6137]:
+                    - generic [ref=f2e6138]:
+                      - strong [ref=f2e6139]: BAS-YT
+                      - generic [ref=f2e6140]: S/ 793.79
+                  - cell [ref=f2e6141]:
+                    - button "Detalle" [ref=f2e6142] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6143] [cursor=pointer]
+                    - button "Editar" [ref=f2e6144] [cursor=pointer]
+                    - button "Baja" [ref=f2e6145] [cursor=pointer]
+                - row [ref=f2e6146]:
+                  - cell [ref=f2e6147]:
+                    - strong [ref=f2e6148]: BOT-100LTS
+                  - cell [ref=f2e6149]:
+                    - button "BOTELLÓN 100LTS" [ref=f2e6150] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e6151]:
+                    - text: MINERIA
+                    - generic [ref=f2e6152]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6153]':
+                    - generic [ref=f2e6154]: "BOM: —"
+                    - generic [ref=f2e6155]: "Plano: —"
+                  - cell "BOT-100LTS S/ 577.40" [ref=f2e6156]:
+                    - generic [ref=f2e6157]:
+                      - strong [ref=f2e6158]: BOT-100LTS
+                      - generic [ref=f2e6159]: S/ 577.40
+                  - cell [ref=f2e6160]:
+                    - button "Detalle" [ref=f2e6161] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6162] [cursor=pointer]
+                    - button "Editar" [ref=f2e6163] [cursor=pointer]
+                    - button "Baja" [ref=f2e6164] [cursor=pointer]
+                - row [ref=f2e6165]:
+                  - cell [ref=f2e6166]:
+                    - strong [ref=f2e6167]: BOT-320LTS
+                  - cell [ref=f2e6168]:
+                    - button "BOTELLÓN 320LTS" [ref=f2e6169] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e6170]:
+                    - text: MINERIA
+                    - generic [ref=f2e6171]: PRESIÓN
+                  - 'cell "BOM: OK Plano: OK" [ref=f2e6172]':
+                    - generic [ref=f2e6173]: "BOM: OK"
+                    - generic [ref=f2e6174]: "Plano: OK"
+                  - cell "BOT-320LTS S/ 1,051.28" [ref=f2e6175]:
+                    - generic [ref=f2e6176]:
+                      - strong [ref=f2e6177]: BOT-320LTS
+                      - generic [ref=f2e6178]: S/ 1,051.28
+                  - cell [ref=f2e6179]:
+                    - button "Detalle" [ref=f2e6180] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6181] [cursor=pointer]
+                    - button "Editar" [ref=f2e6182] [cursor=pointer]
+                    - button "Baja" [ref=f2e6183] [cursor=pointer]
+                - row [ref=f2e6184]:
+                  - cell [ref=f2e6185]:
+                    - strong [ref=f2e6186]: BOT-500LTS
+                  - cell [ref=f2e6187]:
+                    - button "BOTELLÓN 500LTS" [ref=f2e6188] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e6189]:
+                    - text: MINERIA
+                    - generic [ref=f2e6190]: PRESIÓN
+                  - 'cell "BOM: BOM-BOT500 Plano: PL-BOT500" [ref=f2e6191]':
+                    - generic [ref=f2e6192]: "BOM: BOM-BOT500"
+                    - generic [ref=f2e6193]: "Plano: PL-BOT500"
+                  - cell "—" [ref=f2e6194]
+                  - cell [ref=f2e6195]:
+                    - button "Detalle" [ref=f2e6196] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6197] [cursor=pointer]
+                    - button "Editar" [ref=f2e6198] [cursor=pointer]
+                    - button "Baja" [ref=f2e6199] [cursor=pointer]
+                - row [ref=f2e6200]:
+                  - cell [ref=f2e6201]:
+                    - strong [ref=f2e6202]: BUF-04
+                  - cell [ref=f2e6203]:
+                    - button "BUFALO 04\"" [ref=f2e6204] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6205]:
+                    - text: MINERIA
+                    - generic [ref=f2e6206]: VENTILACIÓN
+                  - 'cell "BOM: BOM-BUF04 Plano: PL-BUF04" [ref=f2e6207]':
+                    - generic [ref=f2e6208]: "BOM: BOM-BUF04"
+                    - generic [ref=f2e6209]: "Plano: PL-BUF04"
+                  - cell "BUF-04 S/ 237.40" [ref=f2e6210]:
+                    - generic [ref=f2e6211]:
+                      - strong [ref=f2e6212]: BUF-04
+                      - generic [ref=f2e6213]: S/ 237.40
+                  - cell [ref=f2e6214]:
+                    - button "Detalle" [ref=f2e6215] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6216] [cursor=pointer]
+                    - button "Editar" [ref=f2e6217] [cursor=pointer]
+                    - button "Baja" [ref=f2e6218] [cursor=pointer]
+                - row [ref=f2e6219]:
+                  - cell [ref=f2e6220]:
+                    - strong [ref=f2e6221]: BUF-04-05HP
+                  - cell [ref=f2e6222]:
+                    - button "BUFALO 04\" - 0.5HP" [ref=f2e6223] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6224]:
+                    - text: MINERIA
+                    - generic [ref=f2e6225]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6226]':
+                    - generic [ref=f2e6227]: "BOM: —"
+                    - generic [ref=f2e6228]: "Plano: —"
+                  - cell "BUF-04-05HP S/ 2,371.20" [ref=f2e6229]:
+                    - generic [ref=f2e6230]:
+                      - strong [ref=f2e6231]: BUF-04-05HP
+                      - generic [ref=f2e6232]: S/ 2,371.20
+                  - cell [ref=f2e6233]:
+                    - button "Detalle" [ref=f2e6234] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6235] [cursor=pointer]
+                    - button "Editar" [ref=f2e6236] [cursor=pointer]
+                    - button "Baja" [ref=f2e6237] [cursor=pointer]
+                - row [ref=f2e6238]:
+                  - cell [ref=f2e6239]:
+                    - strong [ref=f2e6240]: BUF-04-1HP
+                  - cell [ref=f2e6241]:
+                    - button "BUFALO 04\" - 1HP" [ref=f2e6242] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6243]:
+                    - text: MINERIA
+                    - generic [ref=f2e6244]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6245]':
+                    - generic [ref=f2e6246]: "BOM: —"
+                    - generic [ref=f2e6247]: "Plano: —"
+                  - cell "BUF-04-1HP S/ 294.08" [ref=f2e6248]:
+                    - generic [ref=f2e6249]:
+                      - strong [ref=f2e6250]: BUF-04-1HP
+                      - generic [ref=f2e6251]: S/ 294.08
+                  - cell [ref=f2e6252]:
+                    - button "Detalle" [ref=f2e6253] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6254] [cursor=pointer]
+                    - button "Editar" [ref=f2e6255] [cursor=pointer]
+                    - button "Baja" [ref=f2e6256] [cursor=pointer]
+                - row [ref=f2e6257]:
+                  - cell [ref=f2e6258]:
+                    - strong [ref=f2e6259]: BUF-04-2HP
+                  - cell [ref=f2e6260]:
+                    - button "BUFALO 04\" - 2HP" [ref=f2e6261] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6262]:
+                    - text: MINERIA
+                    - generic [ref=f2e6263]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6264]':
+                    - generic [ref=f2e6265]: "BOM: —"
+                    - generic [ref=f2e6266]: "Plano: —"
+                  - cell "BUF-04-2HP S/ 1,868.50" [ref=f2e6267]:
+                    - generic [ref=f2e6268]:
+                      - strong [ref=f2e6269]: BUF-04-2HP
+                      - generic [ref=f2e6270]: S/ 1,868.50
+                  - cell [ref=f2e6271]:
+                    - button "Detalle" [ref=f2e6272] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6273] [cursor=pointer]
+                    - button "Editar" [ref=f2e6274] [cursor=pointer]
+                    - button "Baja" [ref=f2e6275] [cursor=pointer]
+                - row [ref=f2e6276]:
+                  - cell [ref=f2e6277]:
+                    - strong [ref=f2e6278]: BUF-04-3HPM
+                  - cell [ref=f2e6279]:
+                    - button "BUFALO 04\" - 3HP MONOFASICO" [ref=f2e6280] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6281]:
+                    - text: MINERIA
+                    - generic [ref=f2e6282]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6283]':
+                    - generic [ref=f2e6284]: "BOM: —"
+                    - generic [ref=f2e6285]: "Plano: —"
+                  - cell "BUF-04-3HPM S/ 1,011.00" [ref=f2e6286]:
+                    - generic [ref=f2e6287]:
+                      - strong [ref=f2e6288]: BUF-04-3HPM
+                      - generic [ref=f2e6289]: S/ 1,011.00
+                  - cell [ref=f2e6290]:
+                    - button "Detalle" [ref=f2e6291] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6292] [cursor=pointer]
+                    - button "Editar" [ref=f2e6293] [cursor=pointer]
+                    - button "Baja" [ref=f2e6294] [cursor=pointer]
+                - row [ref=f2e6295]:
+                  - cell [ref=f2e6296]:
+                    - strong [ref=f2e6297]: BUF-04-3HPT
+                  - cell [ref=f2e6298]:
+                    - button "BUFALO 04\" - 3HP TRIFASICO" [ref=f2e6299] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6300]:
+                    - text: MINERIA
+                    - generic [ref=f2e6301]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6302]':
+                    - generic [ref=f2e6303]: "BOM: —"
+                    - generic [ref=f2e6304]: "Plano: —"
+                  - cell "BUF-04-3HPT S/ 425.09" [ref=f2e6305]:
+                    - generic [ref=f2e6306]:
+                      - strong [ref=f2e6307]: BUF-04-3HPT
+                      - generic [ref=f2e6308]: S/ 425.09
+                  - cell [ref=f2e6309]:
+                    - button "Detalle" [ref=f2e6310] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6311] [cursor=pointer]
+                    - button "Editar" [ref=f2e6312] [cursor=pointer]
+                    - button "Baja" [ref=f2e6313] [cursor=pointer]
+                - row [ref=f2e6314]:
+                  - cell [ref=f2e6315]:
+                    - strong [ref=f2e6316]: BUF-04-65HP
+                  - cell [ref=f2e6317]:
+                    - button "BUFALO 04\" - 6.5HP" [ref=f2e6318] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6319]:
+                    - text: MINERIA
+                    - generic [ref=f2e6320]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6321]':
+                    - generic [ref=f2e6322]: "BOM: —"
+                    - generic [ref=f2e6323]: "Plano: —"
+                  - cell "BUF-04-65HP S/ 2,127.60" [ref=f2e6324]:
+                    - generic [ref=f2e6325]:
+                      - strong [ref=f2e6326]: BUF-04-65HP
+                      - generic [ref=f2e6327]: S/ 2,127.60
+                  - cell [ref=f2e6328]:
+                    - button "Detalle" [ref=f2e6329] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6330] [cursor=pointer]
+                    - button "Editar" [ref=f2e6331] [cursor=pointer]
+                    - button "Baja" [ref=f2e6332] [cursor=pointer]
+                - row [ref=f2e6333]:
+                  - cell [ref=f2e6334]:
+                    - strong [ref=f2e6335]: BUF-06
+                  - cell [ref=f2e6336]:
+                    - button "BUFALO 06\"" [ref=f2e6337] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6338]:
+                    - text: MINERIA
+                    - generic [ref=f2e6339]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6340]':
+                    - generic [ref=f2e6341]: "BOM: —"
+                    - generic [ref=f2e6342]: "Plano: —"
+                  - cell "BUF-06 S/ 686.85" [ref=f2e6343]:
+                    - generic [ref=f2e6344]:
+                      - strong [ref=f2e6345]: BUF-06
+                      - generic [ref=f2e6346]: S/ 686.85
+                  - cell [ref=f2e6347]:
+                    - button "Detalle" [ref=f2e6348] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6349] [cursor=pointer]
+                    - button "Editar" [ref=f2e6350] [cursor=pointer]
+                    - button "Baja" [ref=f2e6351] [cursor=pointer]
+                - row [ref=f2e6352]:
+                  - cell [ref=f2e6353]:
+                    - strong [ref=f2e6354]: BUF-06-5HP
+                  - cell [ref=f2e6355]:
+                    - button "BUFALO 06\" - 5HP" [ref=f2e6356] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6357]:
+                    - text: MINERIA
+                    - generic [ref=f2e6358]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6359]':
+                    - generic [ref=f2e6360]: "BOM: —"
+                    - generic [ref=f2e6361]: "Plano: —"
+                  - cell "BUF-06-5HP S/ 1,395.28" [ref=f2e6362]:
+                    - generic [ref=f2e6363]:
+                      - strong [ref=f2e6364]: BUF-06-5HP
+                      - generic [ref=f2e6365]: S/ 1,395.28
+                  - cell [ref=f2e6366]:
+                    - button "Detalle" [ref=f2e6367] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6368] [cursor=pointer]
+                    - button "Editar" [ref=f2e6369] [cursor=pointer]
+                    - button "Baja" [ref=f2e6370] [cursor=pointer]
+                - row [ref=f2e6371]:
+                  - cell [ref=f2e6372]:
+                    - strong [ref=f2e6373]: BUF-06-913HP
+                  - cell [ref=f2e6374]:
+                    - button "BUFALO 06\" -9/13HP" [ref=f2e6375] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6376]:
+                    - text: MINERIA
+                    - generic [ref=f2e6377]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6378]':
+                    - generic [ref=f2e6379]: "BOM: —"
+                    - generic [ref=f2e6380]: "Plano: —"
+                  - cell "BUF-06-913HP S/ 538.46" [ref=f2e6381]:
+                    - generic [ref=f2e6382]:
+                      - strong [ref=f2e6383]: BUF-06-913HP
+                      - generic [ref=f2e6384]: S/ 538.46
+                  - cell [ref=f2e6385]:
+                    - button "Detalle" [ref=f2e6386] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6387] [cursor=pointer]
+                    - button "Editar" [ref=f2e6388] [cursor=pointer]
+                    - button "Baja" [ref=f2e6389] [cursor=pointer]
+                - row [ref=f2e6390]:
+                  - cell [ref=f2e6391]:
+                    - strong [ref=f2e6392]: BUF-08
+                  - cell [ref=f2e6393]:
+                    - button "BUFALO 08\"" [ref=f2e6394] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6395]:
+                    - text: MINERIA
+                    - generic [ref=f2e6396]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6397]':
+                    - generic [ref=f2e6398]: "BOM: —"
+                    - generic [ref=f2e6399]: "Plano: —"
+                  - cell "BUF-08 S/ 292.37" [ref=f2e6400]:
+                    - generic [ref=f2e6401]:
+                      - strong [ref=f2e6402]: BUF-08
+                      - generic [ref=f2e6403]: S/ 292.37
+                  - cell [ref=f2e6404]:
+                    - button "Detalle" [ref=f2e6405] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6406] [cursor=pointer]
+                    - button "Editar" [ref=f2e6407] [cursor=pointer]
+                    - button "Baja" [ref=f2e6408] [cursor=pointer]
+                - row [ref=f2e6409]:
+                  - cell [ref=f2e6410]:
+                    - strong [ref=f2e6411]: BUF-08-ME
+                  - cell [ref=f2e6412]:
+                    - button "BUFALO 08\" M/ELECT" [ref=f2e6413] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6414]:
+                    - text: MINERIA
+                    - generic [ref=f2e6415]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6416]':
+                    - generic [ref=f2e6417]: "BOM: —"
+                    - generic [ref=f2e6418]: "Plano: —"
+                  - cell "BUF-08-ME S/ 2,179.38" [ref=f2e6419]:
+                    - generic [ref=f2e6420]:
+                      - strong [ref=f2e6421]: BUF-08-ME
+                      - generic [ref=f2e6422]: S/ 2,179.38
+                  - cell [ref=f2e6423]:
+                    - button "Detalle" [ref=f2e6424] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6425] [cursor=pointer]
+                    - button "Editar" [ref=f2e6426] [cursor=pointer]
+                    - button "Baja" [ref=f2e6427] [cursor=pointer]
+                - row [ref=f2e6428]:
+                  - cell [ref=f2e6429]:
+                    - strong [ref=f2e6430]: BUF-10-ME
+                  - cell [ref=f2e6431]:
+                    - button "BUFALO 10\" M/ELECT" [ref=f2e6432] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6433]:
+                    - text: MINERIA
+                    - generic [ref=f2e6434]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6435]':
+                    - generic [ref=f2e6436]: "BOM: —"
+                    - generic [ref=f2e6437]: "Plano: —"
+                  - cell "BUF-10-ME S/ 1,998.06" [ref=f2e6438]:
+                    - generic [ref=f2e6439]:
+                      - strong [ref=f2e6440]: BUF-10-ME
+                      - generic [ref=f2e6441]: S/ 1,998.06
+                  - cell [ref=f2e6442]:
+                    - button "Detalle" [ref=f2e6443] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6444] [cursor=pointer]
+                    - button "Editar" [ref=f2e6445] [cursor=pointer]
+                    - button "Baja" [ref=f2e6446] [cursor=pointer]
+                - row [ref=f2e6447]:
+                  - cell [ref=f2e6448]:
+                    - strong [ref=f2e6449]: BUF-10-PE
+                  - cell [ref=f2e6450]:
+                    - button "BUFALO 10\" M/PETROLERO" [ref=f2e6451] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6452]:
+                    - text: MINERIA
+                    - generic [ref=f2e6453]: VENTILACIÓN
+                  - 'cell "BOM: BOM-BUF10 Plano: PL-BUF10" [ref=f2e6454]':
+                    - generic [ref=f2e6455]: "BOM: BOM-BUF10"
+                    - generic [ref=f2e6456]: "Plano: PL-BUF10"
+                  - cell "BUF-10-PE S/ 362.85" [ref=f2e6457]:
+                    - generic [ref=f2e6458]:
+                      - strong [ref=f2e6459]: BUF-10-PE
+                      - generic [ref=f2e6460]: S/ 362.85
+                  - cell [ref=f2e6461]:
+                    - button "Detalle" [ref=f2e6462] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6463] [cursor=pointer]
+                    - button "Editar" [ref=f2e6464] [cursor=pointer]
+                    - button "Baja" [ref=f2e6465] [cursor=pointer]
+                - row [ref=f2e6466]:
+                  - cell [ref=f2e6467]:
+                    - strong [ref=f2e6468]: CAR-0.5TON
+                  - cell [ref=f2e6469]:
+                    - button "CARRO 500KG" [ref=f2e6470] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e6471]:
+                    - text: MINERIA
+                    - generic [ref=f2e6472]: CARGA
+                  - 'cell "BOM: BOM-CAR05 Plano: PL-CAR05" [ref=f2e6473]':
+                    - generic [ref=f2e6474]: "BOM: BOM-CAR05"
+                    - generic [ref=f2e6475]: "Plano: PL-CAR05"
+                  - cell "CAR-0.5TON S/ 226.72" [ref=f2e6476]:
+                    - generic [ref=f2e6477]:
+                      - strong [ref=f2e6478]: CAR-0.5TON
+                      - generic [ref=f2e6479]: S/ 226.72
+                  - cell [ref=f2e6480]:
+                    - button "Detalle" [ref=f2e6481] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6482] [cursor=pointer]
+                    - button "Editar" [ref=f2e6483] [cursor=pointer]
+                    - button "Baja" [ref=f2e6484] [cursor=pointer]
+                - row [ref=f2e6485]:
+                  - cell [ref=f2e6486]:
+                    - strong [ref=f2e6487]: CAR-1.5TON
+                  - cell [ref=f2e6488]:
+                    - button "CARRO 1.5TON" [ref=f2e6489] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e6490]:
+                    - text: MINERIA
+                    - generic [ref=f2e6491]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e6492]':
+                    - generic [ref=f2e6493]: "BOM: —"
+                    - generic [ref=f2e6494]: "Plano: —"
+                  - cell "CAR-1.5TON S/ 327.45" [ref=f2e6495]:
+                    - generic [ref=f2e6496]:
+                      - strong [ref=f2e6497]: CAR-1.5TON
+                      - generic [ref=f2e6498]: S/ 327.45
+                  - cell [ref=f2e6499]:
+                    - button "Detalle" [ref=f2e6500] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6501] [cursor=pointer]
+                    - button "Editar" [ref=f2e6502] [cursor=pointer]
+                    - button "Baja" [ref=f2e6503] [cursor=pointer]
+                - row [ref=f2e6504]:
+                  - cell [ref=f2e6505]:
+                    - strong [ref=f2e6506]: CAR-1TON8LL
+                  - cell [ref=f2e6507]:
+                    - button "CARRO 1TON 8 LLANTAS" [ref=f2e6508] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e6509]:
+                    - text: MINERIA
+                    - generic [ref=f2e6510]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e6511]':
+                    - generic [ref=f2e6512]: "BOM: —"
+                    - generic [ref=f2e6513]: "Plano: —"
+                  - cell "CAR-1TON8LL S/ 184.80" [ref=f2e6514]:
+                    - generic [ref=f2e6515]:
+                      - strong [ref=f2e6516]: CAR-1TON8LL
+                      - generic [ref=f2e6517]: S/ 184.80
+                  - cell [ref=f2e6518]:
+                    - button "Detalle" [ref=f2e6519] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6520] [cursor=pointer]
+                    - button "Editar" [ref=f2e6521] [cursor=pointer]
+                    - button "Baja" [ref=f2e6522] [cursor=pointer]
+                - row [ref=f2e6523]:
+                  - cell [ref=f2e6524]:
+                    - strong [ref=f2e6525]: CAR-1TONDUAL
+                  - cell [ref=f2e6526]:
+                    - button "CARRO 1TON SISTEMA DUAL" [ref=f2e6527] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e6528]:
+                    - text: MINERIA
+                    - generic [ref=f2e6529]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e6530]':
+                    - generic [ref=f2e6531]: "BOM: —"
+                    - generic [ref=f2e6532]: "Plano: —"
+                  - cell "CAR-1TONDUAL S/ 742.12" [ref=f2e6533]:
+                    - generic [ref=f2e6534]:
+                      - strong [ref=f2e6535]: CAR-1TONDUAL
+                      - generic [ref=f2e6536]: S/ 742.12
+                  - cell [ref=f2e6537]:
+                    - button "Detalle" [ref=f2e6538] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6539] [cursor=pointer]
+                    - button "Editar" [ref=f2e6540] [cursor=pointer]
+                    - button "Baja" [ref=f2e6541] [cursor=pointer]
+                - row [ref=f2e6542]:
+                  - cell [ref=f2e6543]:
+                    - strong [ref=f2e6544]: CAR-1TONPL
+                  - cell [ref=f2e6545]:
+                    - button "CARRO 1TON PALANCA" [ref=f2e6546] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e6547]:
+                    - text: MINERIA
+                    - generic [ref=f2e6548]: CARGA
+                  - 'cell "BOM: BOM-CAR1T Plano: PL-CAR1T" [ref=f2e6549]':
+                    - generic [ref=f2e6550]: "BOM: BOM-CAR1T"
+                    - generic [ref=f2e6551]: "Plano: PL-CAR1T"
+                  - cell "CAR-1TONPL S/ 761.47" [ref=f2e6552]:
+                    - generic [ref=f2e6553]:
+                      - strong [ref=f2e6554]: CAR-1TONPL
+                      - generic [ref=f2e6555]: S/ 761.47
+                  - cell [ref=f2e6556]:
+                    - button "Detalle" [ref=f2e6557] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6558] [cursor=pointer]
+                    - button "Editar" [ref=f2e6559] [cursor=pointer]
+                    - button "Baja" [ref=f2e6560] [cursor=pointer]
+                - row [ref=f2e6561]:
+                  - cell [ref=f2e6562]:
+                    - strong [ref=f2e6563]: CAR-2TON
+                  - cell [ref=f2e6564]:
+                    - button "CARRO 2TON" [ref=f2e6565] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e6566]:
+                    - text: MINERIA
+                    - generic [ref=f2e6567]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e6568]':
+                    - generic [ref=f2e6569]: "BOM: —"
+                    - generic [ref=f2e6570]: "Plano: —"
+                  - cell "CAR-2TON S/ 962.29" [ref=f2e6571]:
+                    - generic [ref=f2e6572]:
+                      - strong [ref=f2e6573]: CAR-2TON
+                      - generic [ref=f2e6574]: S/ 962.29
+                  - cell [ref=f2e6575]:
+                    - button "Detalle" [ref=f2e6576] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6577] [cursor=pointer]
+                    - button "Editar" [ref=f2e6578] [cursor=pointer]
+                    - button "Baja" [ref=f2e6579] [cursor=pointer]
+                - row [ref=f2e6580]:
+                  - cell [ref=f2e6581]:
+                    - strong [ref=f2e6582]: CARRTL
+                  - cell [ref=f2e6583]:
+                    - button "CARRETILLA" [ref=f2e6584] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e6585]:
+                    - text: MINERIA
+                    - generic [ref=f2e6586]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e6587]':
+                    - generic [ref=f2e6588]: "BOM: —"
+                    - generic [ref=f2e6589]: "Plano: —"
+                  - cell "CARRTL S/ 341.68" [ref=f2e6590]:
+                    - generic [ref=f2e6591]:
+                      - strong [ref=f2e6592]: CARRTL
+                      - generic [ref=f2e6593]: S/ 341.68
+                  - cell [ref=f2e6594]:
+                    - button "Detalle" [ref=f2e6595] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6596] [cursor=pointer]
+                    - button "Editar" [ref=f2e6597] [cursor=pointer]
+                    - button "Baja" [ref=f2e6598] [cursor=pointer]
+                - row [ref=f2e6599]:
+                  - cell [ref=f2e6600]:
+                    - strong [ref=f2e6601]: CHAMP-40LTS
+                  - cell [ref=f2e6602]:
+                    - button "CHAMPUSERA 40LTS" [ref=f2e6603] [cursor=pointer]
+                  - cell "INDUSTRIA PRESIÓN" [ref=f2e6604]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e6605]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6606]':
+                    - generic [ref=f2e6607]: "BOM: —"
+                    - generic [ref=f2e6608]: "Plano: —"
+                  - cell "CHAMP-40LTS S/ 2,120.56" [ref=f2e6609]:
+                    - generic [ref=f2e6610]:
+                      - strong [ref=f2e6611]: CHAMP-40LTS
+                      - generic [ref=f2e6612]: S/ 2,120.56
+                  - cell [ref=f2e6613]:
+                    - button "Detalle" [ref=f2e6614] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6615] [cursor=pointer]
+                    - button "Editar" [ref=f2e6616] [cursor=pointer]
+                    - button "Baja" [ref=f2e6617] [cursor=pointer]
+                - row [ref=f2e6618]:
+                  - cell [ref=f2e6619]:
+                    - strong [ref=f2e6620]: CHAMP-80LTS
+                  - cell [ref=f2e6621]:
+                    - button "CHAMPUSERA 80 LTS" [ref=f2e6622] [cursor=pointer]
+                  - cell "MINERIA FABRICADO" [ref=f2e6623]:
+                    - text: MINERIA
+                    - generic [ref=f2e6624]: FABRICADO
+                  - 'cell "BOM: — Plano: —" [ref=f2e6625]':
+                    - generic [ref=f2e6626]: "BOM: —"
+                    - generic [ref=f2e6627]: "Plano: —"
+                  - cell "CHAMP-80LTS S/ 484.20" [ref=f2e6628]:
+                    - generic [ref=f2e6629]:
+                      - strong [ref=f2e6630]: CHAMP-80LTS
+                      - generic [ref=f2e6631]: S/ 484.20
+                  - cell [ref=f2e6632]:
+                    - button "Detalle" [ref=f2e6633] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6634] [cursor=pointer]
+                    - button "Editar" [ref=f2e6635] [cursor=pointer]
+                    - button "Baja" [ref=f2e6636] [cursor=pointer]
+                - row [ref=f2e6637]:
+                  - cell [ref=f2e6638]:
+                    - strong [ref=f2e6639]: CLNT-CAVA
+                  - cell [ref=f2e6640]:
+                    - button "CAVA" [ref=f2e6641] [cursor=pointer]
+                  - cell "SIN RUBRO SIN TIPO" [ref=f2e6642]:
+                    - text: SIN RUBRO
+                    - generic [ref=f2e6643]: SIN TIPO
+                  - 'cell "BOM: — Plano: —" [ref=f2e6644]':
+                    - generic [ref=f2e6645]: "BOM: —"
+                    - generic [ref=f2e6646]: "Plano: —"
+                  - cell "CLNT-CAVA S/ 1,887.36" [ref=f2e6647]:
+                    - generic [ref=f2e6648]:
+                      - strong [ref=f2e6649]: CLNT-CAVA
+                      - generic [ref=f2e6650]: S/ 1,887.36
+                  - cell [ref=f2e6651]:
+                    - button "Detalle" [ref=f2e6652] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6653] [cursor=pointer]
+                    - button "Editar" [ref=f2e6654] [cursor=pointer]
+                    - button "Baja" [ref=f2e6655] [cursor=pointer]
+                - row [ref=f2e6656]:
+                  - cell [ref=f2e6657]:
+                    - strong [ref=f2e6658]: CLNT-J&T
+                  - cell [ref=f2e6659]:
+                    - button "MIN SAFETY J&T" [ref=f2e6660] [cursor=pointer]
+                  - cell "SIN RUBRO SIN TIPO" [ref=f2e6661]:
+                    - text: SIN RUBRO
+                    - generic [ref=f2e6662]: SIN TIPO
+                  - 'cell "BOM: — Plano: —" [ref=f2e6663]':
+                    - generic [ref=f2e6664]: "BOM: —"
+                    - generic [ref=f2e6665]: "Plano: —"
+                  - cell "CLNT-J&T S/ 365.33" [ref=f2e6666]:
+                    - generic [ref=f2e6667]:
+                      - strong [ref=f2e6668]: CLNT-J&T
+                      - generic [ref=f2e6669]: S/ 365.33
+                  - cell [ref=f2e6670]:
+                    - button "Detalle" [ref=f2e6671] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6672] [cursor=pointer]
+                    - button "Editar" [ref=f2e6673] [cursor=pointer]
+                    - button "Baja" [ref=f2e6674] [cursor=pointer]
+                - row [ref=f2e6675]:
+                  - cell [ref=f2e6676]:
+                    - strong [ref=f2e6677]: CLNT-L&G
+                  - cell [ref=f2e6678]:
+                    - button "LOS GIGANTES.E.I.R.L" [ref=f2e6679] [cursor=pointer]
+                  - cell "SIN RUBRO SIN TIPO" [ref=f2e6680]:
+                    - text: SIN RUBRO
+                    - generic [ref=f2e6681]: SIN TIPO
+                  - 'cell "BOM: — Plano: —" [ref=f2e6682]':
+                    - generic [ref=f2e6683]: "BOM: —"
+                    - generic [ref=f2e6684]: "Plano: —"
+                  - cell "CLNT-L&G S/ 566.70" [ref=f2e6685]:
+                    - generic [ref=f2e6686]:
+                      - strong [ref=f2e6687]: CLNT-L&G
+                      - generic [ref=f2e6688]: S/ 566.70
+                  - cell [ref=f2e6689]:
+                    - button "Detalle" [ref=f2e6690] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6691] [cursor=pointer]
+                    - button "Editar" [ref=f2e6692] [cursor=pointer]
+                    - button "Baja" [ref=f2e6693] [cursor=pointer]
+                - row [ref=f2e6694]:
+                  - cell [ref=f2e6695]:
+                    - strong [ref=f2e6696]: COMP-320LTS
+                  - cell [ref=f2e6697]:
+                    - button "COMPRESORA 320LTS" [ref=f2e6698] [cursor=pointer]
+                  - cell "INDUSTRIA PRESIÓN" [ref=f2e6699]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e6700]: PRESIÓN
+                  - 'cell "BOM: BOM-COMP320 Plano: PL-COMP320" [ref=f2e6701]':
+                    - generic [ref=f2e6702]: "BOM: BOM-COMP320"
+                    - generic [ref=f2e6703]: "Plano: PL-COMP320"
+                  - cell "CV.240.MON2 S/ 0.00 CV.240.TRIF9 S/ 1,125.00" [ref=f2e6704]:
+                    - generic [ref=f2e6705]:
+                      - strong [ref=f2e6706]: CV.240.MON2
+                      - generic [ref=f2e6707]: S/ 0.00
+                    - generic [ref=f2e6708]:
+                      - strong [ref=f2e6709]: CV.240.TRIF9
+                      - generic [ref=f2e6710]: S/ 1,125.00
+                  - cell [ref=f2e6711]:
+                    - button "Detalle" [ref=f2e6712] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6713] [cursor=pointer]
+                    - button "Editar" [ref=f2e6714] [cursor=pointer]
+                    - button "Baja" [ref=f2e6715] [cursor=pointer]
+                - row [ref=f2e6716]:
+                  - cell [ref=f2e6717]:
+                    - strong [ref=f2e6718]: COMP-500LTS
+                  - cell [ref=f2e6719]:
+                    - button "COMPRESORA 500LTS" [ref=f2e6720] [cursor=pointer]
+                  - cell "INDUSTRIA SERVICIO" [ref=f2e6721]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e6722]: SERVICIO
+                  - 'cell "BOM: — Plano: —" [ref=f2e6723]':
+                    - generic [ref=f2e6724]: "BOM: —"
+                    - generic [ref=f2e6725]: "Plano: —"
+                  - cell "comp-mod1 S/ 0.00 comp-mod2 S/ 0.00" [ref=f2e6726]:
+                    - generic [ref=f2e6727]:
+                      - strong [ref=f2e6728]: comp-mod1
+                      - generic [ref=f2e6729]: S/ 0.00
+                    - generic [ref=f2e6730]:
+                      - strong [ref=f2e6731]: comp-mod2
+                      - generic [ref=f2e6732]: S/ 0.00
+                  - cell [ref=f2e6733]:
+                    - button "Detalle" [ref=f2e6734] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6735] [cursor=pointer]
+                    - button "Editar" [ref=f2e6736] [cursor=pointer]
+                    - button "Baja" [ref=f2e6737] [cursor=pointer]
+                - row [ref=f2e6738]:
+                  - cell [ref=f2e6739]:
+                    - strong [ref=f2e6740]: COMPH-100LTS
+                  - cell [ref=f2e6741]:
+                    - button "COMPRESORA 100LTS HORIZONTAL" [ref=f2e6742] [cursor=pointer]
+                  - cell "INDUSTRIA PRESIÓN" [ref=f2e6743]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e6744]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6745]':
+                    - generic [ref=f2e6746]: "BOM: —"
+                    - generic [ref=f2e6747]: "Plano: —"
+                  - cell "COMPH-100LTS S/ 1,873.54" [ref=f2e6748]:
+                    - generic [ref=f2e6749]:
+                      - strong [ref=f2e6750]: COMPH-100LTS
+                      - generic [ref=f2e6751]: S/ 1,873.54
+                  - cell [ref=f2e6752]:
+                    - button "Detalle" [ref=f2e6753] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6754] [cursor=pointer]
+                    - button "Editar" [ref=f2e6755] [cursor=pointer]
+                    - button "Baja" [ref=f2e6756] [cursor=pointer]
+                - row [ref=f2e6757]:
+                  - cell [ref=f2e6758]:
+                    - strong [ref=f2e6759]: COMPV-100LTS
+                  - cell [ref=f2e6760]:
+                    - button "COMPRESORA 100LTS VERTICAL" [ref=f2e6761] [cursor=pointer]
+                  - cell "INDUSTRIA PRESIÓN" [ref=f2e6762]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e6763]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6764]':
+                    - generic [ref=f2e6765]: "BOM: —"
+                    - generic [ref=f2e6766]: "Plano: —"
+                  - cell "COMPV-100LTS S/ 1,041.93" [ref=f2e6767]:
+                    - generic [ref=f2e6768]:
+                      - strong [ref=f2e6769]: COMPV-100LTS
+                      - generic [ref=f2e6770]: S/ 1,041.93
+                  - cell [ref=f2e6771]:
+                    - button "Detalle" [ref=f2e6772] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6773] [cursor=pointer]
+                    - button "Editar" [ref=f2e6774] [cursor=pointer]
+                    - button "Baja" [ref=f2e6775] [cursor=pointer]
+                - row [ref=f2e6776]:
+                  - cell [ref=f2e6777]:
+                    - strong [ref=f2e6778]: DEMO-PRD-VENT-001
+                  - cell [ref=f2e6779]:
+                    - button "Ventilador industrial demo" [ref=f2e6780] [cursor=pointer]
+                  - cell "VENTILACION FABRICADO" [ref=f2e6781]:
+                    - text: VENTILACION
+                    - generic [ref=f2e6782]: FABRICADO
+                  - 'cell "BOM: DEMO-BOM-001 Plano: DEMO-PLANO-001" [ref=f2e6783]':
+                    - generic [ref=f2e6784]: "BOM: DEMO-BOM-001"
+                    - generic [ref=f2e6785]: "Plano: DEMO-PLANO-001"
+                  - cell "DEMO-PRD-VENT-001 S/ 668.87" [ref=f2e6786]:
+                    - generic [ref=f2e6787]:
+                      - strong [ref=f2e6788]: DEMO-PRD-VENT-001
+                      - generic [ref=f2e6789]: S/ 668.87
+                  - cell [ref=f2e6790]:
+                    - button "Detalle" [ref=f2e6791] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6792] [cursor=pointer]
+                    - button "Editar" [ref=f2e6793] [cursor=pointer]
+                    - button "Baja" [ref=f2e6794] [cursor=pointer]
+                - row [ref=f2e6795]:
+                  - cell [ref=f2e6796]:
+                    - strong [ref=f2e6797]: DIN-GND30KW
+                  - cell [ref=f2e6798]:
+                    - button "BASE DINAMO GND" [ref=f2e6799] [cursor=pointer]
+                  - cell "MINERIA BASE" [ref=f2e6800]:
+                    - text: MINERIA
+                    - generic [ref=f2e6801]: BASE
+                  - 'cell "BOM: — Plano: —" [ref=f2e6802]':
+                    - generic [ref=f2e6803]: "BOM: —"
+                    - generic [ref=f2e6804]: "Plano: —"
+                  - cell "DIN-GND30KW S/ 1,485.85" [ref=f2e6805]:
+                    - generic [ref=f2e6806]:
+                      - strong [ref=f2e6807]: DIN-GND30KW
+                      - generic [ref=f2e6808]: S/ 1,485.85
+                  - cell [ref=f2e6809]:
+                    - button "Detalle" [ref=f2e6810] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6811] [cursor=pointer]
+                    - button "Editar" [ref=f2e6812] [cursor=pointer]
+                    - button "Baja" [ref=f2e6813] [cursor=pointer]
+                - row [ref=f2e6814]:
+                  - cell [ref=f2e6815]:
+                    - strong [ref=f2e6816]: DIN-GND30KW-POL
+                  - cell [ref=f2e6817]:
+                    - button "DINAMO GND POLEA" [ref=f2e6818] [cursor=pointer]
+                  - cell "MINERIA SERVICIO" [ref=f2e6819]:
+                    - text: MINERIA
+                    - generic [ref=f2e6820]: SERVICIO
+                  - 'cell "BOM: — Plano: —" [ref=f2e6821]':
+                    - generic [ref=f2e6822]: "BOM: —"
+                    - generic [ref=f2e6823]: "Plano: —"
+                  - cell "DIN-GND30KW-POL S/ 4,006.00" [ref=f2e6824]:
+                    - generic [ref=f2e6825]:
+                      - strong [ref=f2e6826]: DIN-GND30KW-POL
+                      - generic [ref=f2e6827]: S/ 4,006.00
+                  - cell [ref=f2e6828]:
+                    - button "Detalle" [ref=f2e6829] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6830] [cursor=pointer]
+                    - button "Editar" [ref=f2e6831] [cursor=pointer]
+                    - button "Baja" [ref=f2e6832] [cursor=pointer]
+                - row [ref=f2e6833]:
+                  - cell [ref=f2e6834]:
+                    - strong [ref=f2e6835]: DIN-PQÑ20KW
+                  - cell [ref=f2e6836]:
+                    - button "BASE DINAMO PQÑ" [ref=f2e6837] [cursor=pointer]
+                  - cell "MINERIA BASE" [ref=f2e6838]:
+                    - text: MINERIA
+                    - generic [ref=f2e6839]: BASE
+                  - 'cell "BOM: BOM-DIN20 Plano: PL-DIN20" [ref=f2e6840]':
+                    - generic [ref=f2e6841]: "BOM: BOM-DIN20"
+                    - generic [ref=f2e6842]: "Plano: PL-DIN20"
+                  - cell "DIN-PQÑ20KW S/ 256.60" [ref=f2e6843]:
+                    - generic [ref=f2e6844]:
+                      - strong [ref=f2e6845]: DIN-PQÑ20KW
+                      - generic [ref=f2e6846]: S/ 256.60
+                  - cell [ref=f2e6847]:
+                    - button "Detalle" [ref=f2e6848] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6849] [cursor=pointer]
+                    - button "Editar" [ref=f2e6850] [cursor=pointer]
+                    - button "Baja" [ref=f2e6851] [cursor=pointer]
+                - row [ref=f2e6852]:
+                  - cell [ref=f2e6853]:
+                    - strong [ref=f2e6854]: DIN-PQÑ20KW-POL
+                  - cell [ref=f2e6855]:
+                    - button "DINAMO PQÑ POLEA" [ref=f2e6856] [cursor=pointer]
+                  - cell "MINERIA SERVICIO" [ref=f2e6857]:
+                    - text: MINERIA
+                    - generic [ref=f2e6858]: SERVICIO
+                  - 'cell "BOM: — Plano: —" [ref=f2e6859]':
+                    - generic [ref=f2e6860]: "BOM: —"
+                    - generic [ref=f2e6861]: "Plano: —"
+                  - cell "DIN-PQÑ20KW-POL S/ 330.66" [ref=f2e6862]:
+                    - generic [ref=f2e6863]:
+                      - strong [ref=f2e6864]: DIN-PQÑ20KW-POL
+                      - generic [ref=f2e6865]: S/ 330.66
+                  - cell [ref=f2e6866]:
+                    - button "Detalle" [ref=f2e6867] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6868] [cursor=pointer]
+                    - button "Editar" [ref=f2e6869] [cursor=pointer]
+                    - button "Baja" [ref=f2e6870] [cursor=pointer]
+                - row [ref=f2e6871]:
+                  - cell [ref=f2e6872]:
+                    - strong [ref=f2e6873]: DOB-EST-12
+                  - cell [ref=f2e6874]:
+                    - button "DOBLADORA 1/2\"" [ref=f2e6875] [cursor=pointer]
+                  - cell "CONSTRUCCIÓN HERRAMIENTA" [ref=f2e6876]:
+                    - text: CONSTRUCCIÓN
+                    - generic [ref=f2e6877]: HERRAMIENTA
+                  - 'cell "BOM: — Plano: —" [ref=f2e6878]':
+                    - generic [ref=f2e6879]: "BOM: —"
+                    - generic [ref=f2e6880]: "Plano: —"
+                  - cell "DOB-EST-12 S/ 343.77" [ref=f2e6881]:
+                    - generic [ref=f2e6882]:
+                      - strong [ref=f2e6883]: DOB-EST-12
+                      - generic [ref=f2e6884]: S/ 343.77
+                  - cell [ref=f2e6885]:
+                    - button "Detalle" [ref=f2e6886] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6887] [cursor=pointer]
+                    - button "Editar" [ref=f2e6888] [cursor=pointer]
+                    - button "Baja" [ref=f2e6889] [cursor=pointer]
+                - row [ref=f2e6890]:
+                  - cell [ref=f2e6891]:
+                    - strong [ref=f2e6892]: DOB-EST-58
+                  - cell [ref=f2e6893]:
+                    - button "DOBLADORA 5/8\"" [ref=f2e6894] [cursor=pointer]
+                  - cell "CONSTRUCCIÓN HERRAMIENTA" [ref=f2e6895]:
+                    - text: CONSTRUCCIÓN
+                    - generic [ref=f2e6896]: HERRAMIENTA
+                  - 'cell "BOM: — Plano: —" [ref=f2e6897]':
+                    - generic [ref=f2e6898]: "BOM: —"
+                    - generic [ref=f2e6899]: "Plano: —"
+                  - cell "DOB-EST-58 S/ 615.00" [ref=f2e6900]:
+                    - generic [ref=f2e6901]:
+                      - strong [ref=f2e6902]: DOB-EST-58
+                      - generic [ref=f2e6903]: S/ 615.00
+                  - cell [ref=f2e6904]:
+                    - button "Detalle" [ref=f2e6905] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6906] [cursor=pointer]
+                    - button "Editar" [ref=f2e6907] [cursor=pointer]
+                    - button "Baja" [ref=f2e6908] [cursor=pointer]
+                - row [ref=f2e6909]:
+                  - cell [ref=f2e6910]:
+                    - strong [ref=f2e6911]: DUMP-2T
+                  - cell [ref=f2e6912]:
+                    - button "MINI DUMPER 2T" [ref=f2e6913] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e6914]:
+                    - text: MINERIA
+                    - generic [ref=f2e6915]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e6916]':
+                    - generic [ref=f2e6917]: "BOM: —"
+                    - generic [ref=f2e6918]: "Plano: —"
+                  - cell "DUMP-2T S/ 562.00" [ref=f2e6919]:
+                    - generic [ref=f2e6920]:
+                      - strong [ref=f2e6921]: DUMP-2T
+                      - generic [ref=f2e6922]: S/ 562.00
+                  - cell [ref=f2e6923]:
+                    - button "Detalle" [ref=f2e6924] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6925] [cursor=pointer]
+                    - button "Editar" [ref=f2e6926] [cursor=pointer]
+                    - button "Baja" [ref=f2e6927] [cursor=pointer]
+                - row [ref=f2e6928]:
+                  - cell [ref=f2e6929]:
+                    - strong [ref=f2e6930]: EXT-01HP14
+                  - cell [ref=f2e6931]:
+                    - button "EXT 01HP (14\")" [ref=f2e6932] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6933]:
+                    - text: MINERIA
+                    - generic [ref=f2e6934]: VENTILACIÓN
+                  - 'cell "BOM: BOM-EXT01 Plano: PL-EXT01" [ref=f2e6935]':
+                    - generic [ref=f2e6936]: "BOM: BOM-EXT01"
+                    - generic [ref=f2e6937]: "Plano: PL-EXT01"
+                  - cell "EXT-01HP14 S/ 508.00" [ref=f2e6938]:
+                    - generic [ref=f2e6939]:
+                      - strong [ref=f2e6940]: EXT-01HP14
+                      - generic [ref=f2e6941]: S/ 508.00
+                  - cell [ref=f2e6942]:
+                    - button "Detalle" [ref=f2e6943] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6944] [cursor=pointer]
+                    - button "Editar" [ref=f2e6945] [cursor=pointer]
+                    - button "Baja" [ref=f2e6946] [cursor=pointer]
+                - row [ref=f2e6947]:
+                  - cell [ref=f2e6948]:
+                    - strong [ref=f2e6949]: EXT-02HP14
+                  - cell [ref=f2e6950]:
+                    - button "EXT 02HP (14\")" [ref=f2e6951] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6952]:
+                    - text: MINERIA
+                    - generic [ref=f2e6953]: VENTILACIÓN
+                  - 'cell "BOM: BOM-EXT02 Plano: PL-EXT02" [ref=f2e6954]':
+                    - generic [ref=f2e6955]: "BOM: BOM-EXT02"
+                    - generic [ref=f2e6956]: "Plano: PL-EXT02"
+                  - cell "EXT-02HP14 S/ 955.37" [ref=f2e6957]:
+                    - generic [ref=f2e6958]:
+                      - strong [ref=f2e6959]: EXT-02HP14
+                      - generic [ref=f2e6960]: S/ 955.37
+                  - cell [ref=f2e6961]:
+                    - button "Detalle" [ref=f2e6962] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6963] [cursor=pointer]
+                    - button "Editar" [ref=f2e6964] [cursor=pointer]
+                    - button "Baja" [ref=f2e6965] [cursor=pointer]
+                - row [ref=f2e6966]:
+                  - cell [ref=f2e6967]:
+                    - strong [ref=f2e6968]: EXT-03HP15M
+                  - cell [ref=f2e6969]:
+                    - button "EXT 03HP (15\") M" [ref=f2e6970] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6971]:
+                    - text: MINERIA
+                    - generic [ref=f2e6972]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6973]':
+                    - generic [ref=f2e6974]: "BOM: —"
+                    - generic [ref=f2e6975]: "Plano: —"
+                  - cell "EXT-03HP15M S/ 1,203.60" [ref=f2e6976]:
+                    - generic [ref=f2e6977]:
+                      - strong [ref=f2e6978]: EXT-03HP15M
+                      - generic [ref=f2e6979]: S/ 1,203.60
+                  - cell [ref=f2e6980]:
+                    - button "Detalle" [ref=f2e6981] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e6982] [cursor=pointer]
+                    - button "Editar" [ref=f2e6983] [cursor=pointer]
+                    - button "Baja" [ref=f2e6984] [cursor=pointer]
+                - row [ref=f2e6985]:
+                  - cell [ref=f2e6986]:
+                    - strong [ref=f2e6987]: EXT-03HP15T
+                  - cell [ref=f2e6988]:
+                    - button "EXT 03HP (15\") T" [ref=f2e6989] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e6990]:
+                    - text: MINERIA
+                    - generic [ref=f2e6991]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e6992]':
+                    - generic [ref=f2e6993]: "BOM: —"
+                    - generic [ref=f2e6994]: "Plano: —"
+                  - cell "EXT-03HP15T S/ 1,292.41" [ref=f2e6995]:
+                    - generic [ref=f2e6996]:
+                      - strong [ref=f2e6997]: EXT-03HP15T
+                      - generic [ref=f2e6998]: S/ 1,292.41
+                  - cell [ref=f2e6999]:
+                    - button "Detalle" [ref=f2e7000] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7001] [cursor=pointer]
+                    - button "Editar" [ref=f2e7002] [cursor=pointer]
+                    - button "Baja" [ref=f2e7003] [cursor=pointer]
+                - row [ref=f2e7004]:
+                  - cell [ref=f2e7005]:
+                    - strong [ref=f2e7006]: EXT-05HP17
+                  - cell [ref=f2e7007]:
+                    - button "EXT 05HP (17\")" [ref=f2e7008] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e7009]:
+                    - text: MINERIA
+                    - generic [ref=f2e7010]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7011]':
+                    - generic [ref=f2e7012]: "BOM: —"
+                    - generic [ref=f2e7013]: "Plano: —"
+                  - cell "EXT-05HP17 S/ 361.10" [ref=f2e7014]:
+                    - generic [ref=f2e7015]:
+                      - strong [ref=f2e7016]: EXT-05HP17
+                      - generic [ref=f2e7017]: S/ 361.10
+                  - cell [ref=f2e7018]:
+                    - button "Detalle" [ref=f2e7019] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7020] [cursor=pointer]
+                    - button "Editar" [ref=f2e7021] [cursor=pointer]
+                    - button "Baja" [ref=f2e7022] [cursor=pointer]
+                - row [ref=f2e7023]:
+                  - cell [ref=f2e7024]:
+                    - strong [ref=f2e7025]: EXT-07HP18
+                  - cell [ref=f2e7026]:
+                    - button "EXT 07.5HP (18\")" [ref=f2e7027] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e7028]:
+                    - text: MINERIA
+                    - generic [ref=f2e7029]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7030]':
+                    - generic [ref=f2e7031]: "BOM: —"
+                    - generic [ref=f2e7032]: "Plano: —"
+                  - cell "EXT-07HP18 S/ 1,953.23" [ref=f2e7033]:
+                    - generic [ref=f2e7034]:
+                      - strong [ref=f2e7035]: EXT-07HP18
+                      - generic [ref=f2e7036]: S/ 1,953.23
+                  - cell [ref=f2e7037]:
+                    - button "Detalle" [ref=f2e7038] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7039] [cursor=pointer]
+                    - button "Editar" [ref=f2e7040] [cursor=pointer]
+                    - button "Baja" [ref=f2e7041] [cursor=pointer]
+                - row [ref=f2e7042]:
+                  - cell [ref=f2e7043]:
+                    - strong [ref=f2e7044]: EXT-10HP21
+                  - cell [ref=f2e7045]:
+                    - button "EXT 10HP (21\")" [ref=f2e7046] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e7047]:
+                    - text: MINERIA
+                    - generic [ref=f2e7048]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7049]':
+                    - generic [ref=f2e7050]: "BOM: —"
+                    - generic [ref=f2e7051]: "Plano: —"
+                  - cell "EXT-10HP21 S/ 1,453.55" [ref=f2e7052]:
+                    - generic [ref=f2e7053]:
+                      - strong [ref=f2e7054]: EXT-10HP21
+                      - generic [ref=f2e7055]: S/ 1,453.55
+                  - cell [ref=f2e7056]:
+                    - button "Detalle" [ref=f2e7057] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7058] [cursor=pointer]
+                    - button "Editar" [ref=f2e7059] [cursor=pointer]
+                    - button "Baja" [ref=f2e7060] [cursor=pointer]
+                - row [ref=f2e7061]:
+                  - cell [ref=f2e7062]:
+                    - strong [ref=f2e7063]: EXT-13HP17-CB
+                  - cell [ref=f2e7064]:
+                    - button "EXT 13HP (17\") C/BASE" [ref=f2e7065] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e7066]:
+                    - text: MINERIA
+                    - generic [ref=f2e7067]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7068]':
+                    - generic [ref=f2e7069]: "BOM: —"
+                    - generic [ref=f2e7070]: "Plano: —"
+                  - cell "EXT-13HP17-CB S/ 2,162.70" [ref=f2e7071]:
+                    - generic [ref=f2e7072]:
+                      - strong [ref=f2e7073]: EXT-13HP17-CB
+                      - generic [ref=f2e7074]: S/ 2,162.70
+                  - cell [ref=f2e7075]:
+                    - button "Detalle" [ref=f2e7076] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7077] [cursor=pointer]
+                    - button "Editar" [ref=f2e7078] [cursor=pointer]
+                    - button "Baja" [ref=f2e7079] [cursor=pointer]
+                - row [ref=f2e7080]:
+                  - cell [ref=f2e7081]:
+                    - strong [ref=f2e7082]: EXT-20HP25
+                  - cell [ref=f2e7083]:
+                    - button "EXT 20HP (25\")" [ref=f2e7084] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e7085]:
+                    - text: MINERIA
+                    - generic [ref=f2e7086]: VENTILACIÓN
+                  - 'cell "BOM: BOM-EXT20 Plano: PL-EXT20" [ref=f2e7087]':
+                    - generic [ref=f2e7088]: "BOM: BOM-EXT20"
+                    - generic [ref=f2e7089]: "Plano: PL-EXT20"
+                  - cell "EXT-20HP25 S/ 565.30" [ref=f2e7090]:
+                    - generic [ref=f2e7091]:
+                      - strong [ref=f2e7092]: EXT-20HP25
+                      - generic [ref=f2e7093]: S/ 565.30
+                  - cell [ref=f2e7094]:
+                    - button "Detalle" [ref=f2e7095] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7096] [cursor=pointer]
+                    - button "Editar" [ref=f2e7097] [cursor=pointer]
+                    - button "Baja" [ref=f2e7098] [cursor=pointer]
+                - row [ref=f2e7099]:
+                  - cell [ref=f2e7100]:
+                    - strong [ref=f2e7101]: EXT-25HP25
+                  - cell [ref=f2e7102]:
+                    - button "EXT 25HP (25\")" [ref=f2e7103] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e7104]:
+                    - text: MINERIA
+                    - generic [ref=f2e7105]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7106]':
+                    - generic [ref=f2e7107]: "BOM: —"
+                    - generic [ref=f2e7108]: "Plano: —"
+                  - cell "EXT-25HP25 S/ 900.00" [ref=f2e7109]:
+                    - generic [ref=f2e7110]:
+                      - strong [ref=f2e7111]: EXT-25HP25
+                      - generic [ref=f2e7112]: S/ 900.00
+                  - cell [ref=f2e7113]:
+                    - button "Detalle" [ref=f2e7114] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7115] [cursor=pointer]
+                    - button "Editar" [ref=f2e7116] [cursor=pointer]
+                    - button "Baja" [ref=f2e7117] [cursor=pointer]
+                - row [ref=f2e7118]:
+                  - cell [ref=f2e7119]:
+                    - strong [ref=f2e7120]: EXT-30HP25
+                  - cell [ref=f2e7121]:
+                    - button "EXT 30HP (25\")" [ref=f2e7122] [cursor=pointer]
+                  - cell "MINERIA VENTILACIÓN" [ref=f2e7123]:
+                    - text: MINERIA
+                    - generic [ref=f2e7124]: VENTILACIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7125]':
+                    - generic [ref=f2e7126]: "BOM: —"
+                    - generic [ref=f2e7127]: "Plano: —"
+                  - cell "EXT-30HP25 S/ 1,295.19" [ref=f2e7128]:
+                    - generic [ref=f2e7129]:
+                      - strong [ref=f2e7130]: EXT-30HP25
+                      - generic [ref=f2e7131]: S/ 1,295.19
+                  - cell [ref=f2e7132]:
+                    - button "Detalle" [ref=f2e7133] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7134] [cursor=pointer]
+                    - button "Editar" [ref=f2e7135] [cursor=pointer]
+                    - button "Baja" [ref=f2e7136] [cursor=pointer]
+                - row [ref=f2e7137]:
+                  - cell [ref=f2e7138]:
+                    - strong [ref=f2e7139]: GT-HIDR-10T
+                  - cell [ref=f2e7140]:
+                    - button "GATA HIDRAULICA TIPO BOTELLA 10TON" [ref=f2e7141] [cursor=pointer]
+                  - cell "INDUSTRIA BASE" [ref=f2e7142]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7143]: BASE
+                  - 'cell "BOM: — Plano: —" [ref=f2e7144]':
+                    - generic [ref=f2e7145]: "BOM: —"
+                    - generic [ref=f2e7146]: "Plano: —"
+                  - cell "GT-HIDR-10T S/ 1,341.91" [ref=f2e7147]:
+                    - generic [ref=f2e7148]:
+                      - strong [ref=f2e7149]: GT-HIDR-10T
+                      - generic [ref=f2e7150]: S/ 1,341.91
+                  - cell [ref=f2e7151]:
+                    - button "Detalle" [ref=f2e7152] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7153] [cursor=pointer]
+                    - button "Editar" [ref=f2e7154] [cursor=pointer]
+                    - button "Baja" [ref=f2e7155] [cursor=pointer]
+                - row [ref=f2e7156]:
+                  - cell [ref=f2e7157]:
+                    - strong [ref=f2e7158]: HID-ELECT
+                  - cell [ref=f2e7159]:
+                    - button "HIDROLAVADORA" [ref=f2e7160] [cursor=pointer]
+                  - cell "INDUSTRIA BASE" [ref=f2e7161]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7162]: BASE
+                  - 'cell "BOM: — Plano: —" [ref=f2e7163]':
+                    - generic [ref=f2e7164]: "BOM: —"
+                    - generic [ref=f2e7165]: "Plano: —"
+                  - cell "HID-ELECT S/ 1,589.31" [ref=f2e7166]:
+                    - generic [ref=f2e7167]:
+                      - strong [ref=f2e7168]: HID-ELECT
+                      - generic [ref=f2e7169]: S/ 1,589.31
+                  - cell [ref=f2e7170]:
+                    - button "Detalle" [ref=f2e7171] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7172] [cursor=pointer]
+                    - button "Editar" [ref=f2e7173] [cursor=pointer]
+                    - button "Baja" [ref=f2e7174] [cursor=pointer]
+                - row [ref=f2e7175]:
+                  - cell [ref=f2e7176]:
+                    - strong [ref=f2e7177]: HID-GASOL
+                  - cell [ref=f2e7178]:
+                    - button "HIDROLV GASOL" [ref=f2e7179] [cursor=pointer]
+                  - cell "INDUSTRIA BASE" [ref=f2e7180]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7181]: BASE
+                  - 'cell "BOM: — Plano: —" [ref=f2e7182]':
+                    - generic [ref=f2e7183]: "BOM: —"
+                    - generic [ref=f2e7184]: "Plano: —"
+                  - cell "HID-GASOL S/ 437.52" [ref=f2e7185]:
+                    - generic [ref=f2e7186]:
+                      - strong [ref=f2e7187]: HID-GASOL
+                      - generic [ref=f2e7188]: S/ 437.52
+                  - cell [ref=f2e7189]:
+                    - button "Detalle" [ref=f2e7190] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7191] [cursor=pointer]
+                    - button "Editar" [ref=f2e7192] [cursor=pointer]
+                    - button "Baja" [ref=f2e7193] [cursor=pointer]
+                - row [ref=f2e7194]:
+                  - cell [ref=f2e7195]:
+                    - strong [ref=f2e7196]: MES-VIB
+                  - cell [ref=f2e7197]:
+                    - button "MESA VIBRADORA" [ref=f2e7198] [cursor=pointer]
+                  - cell "CONSTRUCCIÓN MAQUINARIA" [ref=f2e7199]:
+                    - text: CONSTRUCCIÓN
+                    - generic [ref=f2e7200]: MAQUINARIA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7201]':
+                    - generic [ref=f2e7202]: "BOM: —"
+                    - generic [ref=f2e7203]: "Plano: —"
+                  - cell "MES-VIB S/ 487.32" [ref=f2e7204]:
+                    - generic [ref=f2e7205]:
+                      - strong [ref=f2e7206]: MES-VIB
+                      - generic [ref=f2e7207]: S/ 487.32
+                  - cell [ref=f2e7208]:
+                    - button "Detalle" [ref=f2e7209] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7210] [cursor=pointer]
+                    - button "Editar" [ref=f2e7211] [cursor=pointer]
+                    - button "Baja" [ref=f2e7212] [cursor=pointer]
+                - row [ref=f2e7213]:
+                  - cell [ref=f2e7214]:
+                    - strong [ref=f2e7215]: MOL-GRNS
+                  - cell [ref=f2e7216]:
+                    - button "MOLINO DE GRANOS" [ref=f2e7217] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7218]:
+                    - text: MINERIA
+                    - generic [ref=f2e7219]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7220]':
+                    - generic [ref=f2e7221]: "BOM: —"
+                    - generic [ref=f2e7222]: "Plano: —"
+                  - cell "MOL-GRNS S/ 901.23" [ref=f2e7223]:
+                    - generic [ref=f2e7224]:
+                      - strong [ref=f2e7225]: MOL-GRNS
+                      - generic [ref=f2e7226]: S/ 901.23
+                  - cell [ref=f2e7227]:
+                    - button "Detalle" [ref=f2e7228] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7229] [cursor=pointer]
+                    - button "Editar" [ref=f2e7230] [cursor=pointer]
+                    - button "Baja" [ref=f2e7231] [cursor=pointer]
+                - row [ref=f2e7232]:
+                  - cell [ref=f2e7233]:
+                    - strong [ref=f2e7234]: MOL-KK2PZ
+                  - cell [ref=f2e7235]:
+                    - button "MOLDE KINGKONG 2 PZAS" [ref=f2e7236] [cursor=pointer]
+                  - cell "CONSTRUCCIÓN MOLDE" [ref=f2e7237]:
+                    - text: CONSTRUCCIÓN
+                    - generic [ref=f2e7238]: MOLDE
+                  - 'cell "BOM: — Plano: —" [ref=f2e7239]':
+                    - generic [ref=f2e7240]: "BOM: —"
+                    - generic [ref=f2e7241]: "Plano: —"
+                  - cell "MOL-KK2PZ S/ 452.12" [ref=f2e7242]:
+                    - generic [ref=f2e7243]:
+                      - strong [ref=f2e7244]: MOL-KK2PZ
+                      - generic [ref=f2e7245]: S/ 452.12
+                  - cell [ref=f2e7246]:
+                    - button "Detalle" [ref=f2e7247] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7248] [cursor=pointer]
+                    - button "Editar" [ref=f2e7249] [cursor=pointer]
+                    - button "Baja" [ref=f2e7250] [cursor=pointer]
+                - row [ref=f2e7251]:
+                  - cell [ref=f2e7252]:
+                    - strong [ref=f2e7253]: MOL-KK3PZ
+                  - cell [ref=f2e7254]:
+                    - button "MOLDE KINGKONG 3 PZAS" [ref=f2e7255] [cursor=pointer]
+                  - cell "INDUSTRIA BASE" [ref=f2e7256]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7257]: BASE
+                  - 'cell "BOM: — Plano: —" [ref=f2e7258]':
+                    - generic [ref=f2e7259]: "BOM: —"
+                    - generic [ref=f2e7260]: "Plano: —"
+                  - cell "MOL-KK3PZ S/ 1,072.38" [ref=f2e7261]:
+                    - generic [ref=f2e7262]:
+                      - strong [ref=f2e7263]: MOL-KK3PZ
+                      - generic [ref=f2e7264]: S/ 1,072.38
+                  - cell [ref=f2e7265]:
+                    - button "Detalle" [ref=f2e7266] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7267] [cursor=pointer]
+                    - button "Editar" [ref=f2e7268] [cursor=pointer]
+                    - button "Baja" [ref=f2e7269] [cursor=pointer]
+                - row [ref=f2e7270]:
+                  - cell [ref=f2e7271]:
+                    - strong [ref=f2e7272]: PLAT-CAR0.5T
+                  - cell [ref=f2e7273]:
+                    - button "PLATAFORMA 500KG" [ref=f2e7274] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7275]:
+                    - text: MINERIA
+                    - generic [ref=f2e7276]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7277]':
+                    - generic [ref=f2e7278]: "BOM: —"
+                    - generic [ref=f2e7279]: "Plano: —"
+                  - cell "PLAT-CAR0.5T S/ 233.47" [ref=f2e7280]:
+                    - generic [ref=f2e7281]:
+                      - strong [ref=f2e7282]: PLAT-CAR0.5T
+                      - generic [ref=f2e7283]: S/ 233.47
+                  - cell [ref=f2e7284]:
+                    - button "Detalle" [ref=f2e7285] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7286] [cursor=pointer]
+                    - button "Editar" [ref=f2e7287] [cursor=pointer]
+                    - button "Baja" [ref=f2e7288] [cursor=pointer]
+                - row [ref=f2e7289]:
+                  - cell [ref=f2e7290]:
+                    - strong [ref=f2e7291]: PLAT-CAR1.5T
+                  - cell [ref=f2e7292]:
+                    - button "PLATAFORMA DE CARGA 1.5T" [ref=f2e7293] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7294]:
+                    - text: MINERIA
+                    - generic [ref=f2e7295]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7296]':
+                    - generic [ref=f2e7297]: "BOM: —"
+                    - generic [ref=f2e7298]: "Plano: —"
+                  - cell "PLAT-CAR1.5T S/ 287.68" [ref=f2e7299]:
+                    - generic [ref=f2e7300]:
+                      - strong [ref=f2e7301]: PLAT-CAR1.5T
+                      - generic [ref=f2e7302]: S/ 287.68
+                  - cell [ref=f2e7303]:
+                    - button "Detalle" [ref=f2e7304] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7305] [cursor=pointer]
+                    - button "Editar" [ref=f2e7306] [cursor=pointer]
+                    - button "Baja" [ref=f2e7307] [cursor=pointer]
+                - row [ref=f2e7308]:
+                  - cell [ref=f2e7309]:
+                    - strong [ref=f2e7310]: PLAT-CAR1T
+                  - cell [ref=f2e7311]:
+                    - button "PLATAFORMA DE CARGA 1T" [ref=f2e7312] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7313]:
+                    - text: MINERIA
+                    - generic [ref=f2e7314]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7315]':
+                    - generic [ref=f2e7316]: "BOM: —"
+                    - generic [ref=f2e7317]: "Plano: —"
+                  - cell "PLAT-CAR1T S/ 258.61" [ref=f2e7318]:
+                    - generic [ref=f2e7319]:
+                      - strong [ref=f2e7320]: PLAT-CAR1T
+                      - generic [ref=f2e7321]: S/ 258.61
+                  - cell [ref=f2e7322]:
+                    - button "Detalle" [ref=f2e7323] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7324] [cursor=pointer]
+                    - button "Editar" [ref=f2e7325] [cursor=pointer]
+                    - button "Baja" [ref=f2e7326] [cursor=pointer]
+                - row [ref=f2e7327]:
+                  - cell [ref=f2e7328]:
+                    - strong [ref=f2e7329]: PLAT-CAR2T
+                  - cell [ref=f2e7330]:
+                    - button "PLATAFORMA DE CARGA 2T" [ref=f2e7331] [cursor=pointer]
+                  - cell "INDUSTRIA BASE" [ref=f2e7332]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7333]: BASE
+                  - 'cell "BOM: — Plano: —" [ref=f2e7334]':
+                    - generic [ref=f2e7335]: "BOM: —"
+                    - generic [ref=f2e7336]: "Plano: —"
+                  - cell "PLAT-CAR2T S/ 440.77" [ref=f2e7337]:
+                    - generic [ref=f2e7338]:
+                      - strong [ref=f2e7339]: PLAT-CAR2T
+                      - generic [ref=f2e7340]: S/ 440.77
+                  - cell [ref=f2e7341]:
+                    - button "Detalle" [ref=f2e7342] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7343] [cursor=pointer]
+                    - button "Editar" [ref=f2e7344] [cursor=pointer]
+                    - button "Baja" [ref=f2e7345] [cursor=pointer]
+                - row [ref=f2e7346]:
+                  - cell [ref=f2e7347]:
+                    - strong [ref=f2e7348]: PREN-HID-10T
+                  - cell [ref=f2e7349]:
+                    - button "PRENSA HIDRAULICA 10T" [ref=f2e7350] [cursor=pointer]
+                  - cell "INDUSTRIA BASE" [ref=f2e7351]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7352]: BASE
+                  - 'cell "BOM: — Plano: —" [ref=f2e7353]':
+                    - generic [ref=f2e7354]: "BOM: —"
+                    - generic [ref=f2e7355]: "Plano: —"
+                  - cell "PREN-HID-10T S/ 1,211.14" [ref=f2e7356]:
+                    - generic [ref=f2e7357]:
+                      - strong [ref=f2e7358]: PREN-HID-10T
+                      - generic [ref=f2e7359]: S/ 1,211.14
+                  - cell [ref=f2e7360]:
+                    - button "Detalle" [ref=f2e7361] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7362] [cursor=pointer]
+                    - button "Editar" [ref=f2e7363] [cursor=pointer]
+                    - button "Baja" [ref=f2e7364] [cursor=pointer]
+                - row [ref=f2e7365]:
+                  - cell [ref=f2e7366]:
+                    - strong [ref=f2e7367]: PREN-HID-10TM2
+                  - cell [ref=f2e7368]:
+                    - button "PRENSA HIDRAULICA 10T M2" [ref=f2e7369] [cursor=pointer]
+                  - cell "CONSTRUCCIÓN ENSAYOS" [ref=f2e7370]:
+                    - text: CONSTRUCCIÓN
+                    - generic [ref=f2e7371]: ENSAYOS
+                  - 'cell "BOM: — Plano: —" [ref=f2e7372]':
+                    - generic [ref=f2e7373]: "BOM: —"
+                    - generic [ref=f2e7374]: "Plano: —"
+                  - cell "PREN-HID-10TM2 S/ 478.50" [ref=f2e7375]:
+                    - generic [ref=f2e7376]:
+                      - strong [ref=f2e7377]: PREN-HID-10TM2
+                      - generic [ref=f2e7378]: S/ 478.50
+                  - cell [ref=f2e7379]:
+                    - button "Detalle" [ref=f2e7380] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7381] [cursor=pointer]
+                    - button "Editar" [ref=f2e7382] [cursor=pointer]
+                    - button "Baja" [ref=f2e7383] [cursor=pointer]
+                - row [ref=f2e7384]:
+                  - cell [ref=f2e7385]:
+                    - strong [ref=f2e7386]: PROB-CIL
+                  - cell [ref=f2e7387]:
+                    - button "PROBETA CILINDRICA" [ref=f2e7388] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7389]:
+                    - text: MINERIA
+                    - generic [ref=f2e7390]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7391]':
+                    - generic [ref=f2e7392]: "BOM: —"
+                    - generic [ref=f2e7393]: "Plano: —"
+                  - cell "PROB-CIL S/ 470.77" [ref=f2e7394]:
+                    - generic [ref=f2e7395]:
+                      - strong [ref=f2e7396]: PROB-CIL
+                      - generic [ref=f2e7397]: S/ 470.77
+                  - cell [ref=f2e7398]:
+                    - button "Detalle" [ref=f2e7399] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7400] [cursor=pointer]
+                    - button "Editar" [ref=f2e7401] [cursor=pointer]
+                    - button "Baja" [ref=f2e7402] [cursor=pointer]
+                - row [ref=f2e7403]:
+                  - cell [ref=f2e7404]:
+                    - strong [ref=f2e7405]: PUL-1000LTS
+                  - cell [ref=f2e7406]:
+                    - button "PULMÓN 1000LTS" [ref=f2e7407] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7408]:
+                    - text: MINERIA
+                    - generic [ref=f2e7409]: PRESIÓN
+                  - 'cell "BOM: BOM-PUL1000 Plano: PL-PUL1000" [ref=f2e7410]':
+                    - generic [ref=f2e7411]: "BOM: BOM-PUL1000"
+                    - generic [ref=f2e7412]: "Plano: PL-PUL1000"
+                  - cell "PUL-1000LTS S/ 367.98" [ref=f2e7413]:
+                    - generic [ref=f2e7414]:
+                      - strong [ref=f2e7415]: PUL-1000LTS
+                      - generic [ref=f2e7416]: S/ 367.98
+                  - cell [ref=f2e7417]:
+                    - button "Detalle" [ref=f2e7418] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7419] [cursor=pointer]
+                    - button "Editar" [ref=f2e7420] [cursor=pointer]
+                    - button "Baja" [ref=f2e7421] [cursor=pointer]
+                - row [ref=f2e7422]:
+                  - cell [ref=f2e7423]:
+                    - strong [ref=f2e7424]: PUL-100LTS
+                  - cell [ref=f2e7425]:
+                    - button "PULMÓN 100LTS" [ref=f2e7426] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7427]:
+                    - text: MINERIA
+                    - generic [ref=f2e7428]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7429]':
+                    - generic [ref=f2e7430]: "BOM: —"
+                    - generic [ref=f2e7431]: "Plano: —"
+                  - cell "PUL-100LTS S/ 397.03" [ref=f2e7432]:
+                    - generic [ref=f2e7433]:
+                      - strong [ref=f2e7434]: PUL-100LTS
+                      - generic [ref=f2e7435]: S/ 397.03
+                  - cell [ref=f2e7436]:
+                    - button "Detalle" [ref=f2e7437] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7438] [cursor=pointer]
+                    - button "Editar" [ref=f2e7439] [cursor=pointer]
+                    - button "Baja" [ref=f2e7440] [cursor=pointer]
+                - row [ref=f2e7441]:
+                  - cell [ref=f2e7442]:
+                    - strong [ref=f2e7443]: PUL-1200LTS
+                  - cell [ref=f2e7444]:
+                    - button "PULMÓN 1200LTS" [ref=f2e7445] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7446]:
+                    - text: MINERIA
+                    - generic [ref=f2e7447]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7448]':
+                    - generic [ref=f2e7449]: "BOM: —"
+                    - generic [ref=f2e7450]: "Plano: —"
+                  - cell "PUL-1200LTS S/ 167.03" [ref=f2e7451]:
+                    - generic [ref=f2e7452]:
+                      - strong [ref=f2e7453]: PUL-1200LTS
+                      - generic [ref=f2e7454]: S/ 167.03
+                  - cell [ref=f2e7455]:
+                    - button "Detalle" [ref=f2e7456] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7457] [cursor=pointer]
+                    - button "Editar" [ref=f2e7458] [cursor=pointer]
+                    - button "Baja" [ref=f2e7459] [cursor=pointer]
+                - row [ref=f2e7460]:
+                  - cell [ref=f2e7461]:
+                    - strong [ref=f2e7462]: PUL-1500LTS
+                  - cell [ref=f2e7463]:
+                    - button "PULMÓN 1500LTS" [ref=f2e7464] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7465]:
+                    - text: MINERIA
+                    - generic [ref=f2e7466]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7467]':
+                    - generic [ref=f2e7468]: "BOM: —"
+                    - generic [ref=f2e7469]: "Plano: —"
+                  - cell "PUL-1500LTS S/ 1,672.05" [ref=f2e7470]:
+                    - generic [ref=f2e7471]:
+                      - strong [ref=f2e7472]: PUL-1500LTS
+                      - generic [ref=f2e7473]: S/ 1,672.05
+                  - cell [ref=f2e7474]:
+                    - button "Detalle" [ref=f2e7475] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7476] [cursor=pointer]
+                    - button "Editar" [ref=f2e7477] [cursor=pointer]
+                    - button "Baja" [ref=f2e7478] [cursor=pointer]
+                - row [ref=f2e7479]:
+                  - cell [ref=f2e7480]:
+                    - strong [ref=f2e7481]: PUL-2000LTS
+                  - cell [ref=f2e7482]:
+                    - button "PULMÓN 2000LTS" [ref=f2e7483] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7484]:
+                    - text: MINERIA
+                    - generic [ref=f2e7485]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7486]':
+                    - generic [ref=f2e7487]: "BOM: —"
+                    - generic [ref=f2e7488]: "Plano: —"
+                  - cell "PUL-2000LTS S/ 2,650.55" [ref=f2e7489]:
+                    - generic [ref=f2e7490]:
+                      - strong [ref=f2e7491]: PUL-2000LTS
+                      - generic [ref=f2e7492]: S/ 2,650.55
+                  - cell [ref=f2e7493]:
+                    - button "Detalle" [ref=f2e7494] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7495] [cursor=pointer]
+                    - button "Editar" [ref=f2e7496] [cursor=pointer]
+                    - button "Baja" [ref=f2e7497] [cursor=pointer]
+                - row [ref=f2e7498]:
+                  - cell [ref=f2e7499]:
+                    - strong [ref=f2e7500]: PUL-2500LTS
+                  - cell [ref=f2e7501]:
+                    - button "PULMÓN 2500LTS" [ref=f2e7502] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7503]:
+                    - text: MINERIA
+                    - generic [ref=f2e7504]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7505]':
+                    - generic [ref=f2e7506]: "BOM: —"
+                    - generic [ref=f2e7507]: "Plano: —"
+                  - cell "PUL-2500LTS S/ 664.44" [ref=f2e7508]:
+                    - generic [ref=f2e7509]:
+                      - strong [ref=f2e7510]: PUL-2500LTS
+                      - generic [ref=f2e7511]: S/ 664.44
+                  - cell [ref=f2e7512]:
+                    - button "Detalle" [ref=f2e7513] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7514] [cursor=pointer]
+                    - button "Editar" [ref=f2e7515] [cursor=pointer]
+                    - button "Baja" [ref=f2e7516] [cursor=pointer]
+                - row [ref=f2e7517]:
+                  - cell [ref=f2e7518]:
+                    - strong [ref=f2e7519]: PUL-3000LTS
+                  - cell [ref=f2e7520]:
+                    - button "PULMÓN 3000LTS" [ref=f2e7521] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7522]:
+                    - text: MINERIA
+                    - generic [ref=f2e7523]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7524]':
+                    - generic [ref=f2e7525]: "BOM: —"
+                    - generic [ref=f2e7526]: "Plano: —"
+                  - cell "PUL-3000LTS S/ 422.26" [ref=f2e7527]:
+                    - generic [ref=f2e7528]:
+                      - strong [ref=f2e7529]: PUL-3000LTS
+                      - generic [ref=f2e7530]: S/ 422.26
+                  - cell [ref=f2e7531]:
+                    - button "Detalle" [ref=f2e7532] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7533] [cursor=pointer]
+                    - button "Editar" [ref=f2e7534] [cursor=pointer]
+                    - button "Baja" [ref=f2e7535] [cursor=pointer]
+                - row [ref=f2e7536]:
+                  - cell [ref=f2e7537]:
+                    - strong [ref=f2e7538]: PUL-4000LTS-14
+                  - cell [ref=f2e7539]:
+                    - button "PULMÓN 4000LTS 1/4\"" [ref=f2e7540] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7541]:
+                    - text: MINERIA
+                    - generic [ref=f2e7542]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7543]':
+                    - generic [ref=f2e7544]: "BOM: —"
+                    - generic [ref=f2e7545]: "Plano: —"
+                  - cell "PUL-4000LTS-14 S/ 456.51" [ref=f2e7546]:
+                    - generic [ref=f2e7547]:
+                      - strong [ref=f2e7548]: PUL-4000LTS-14
+                      - generic [ref=f2e7549]: S/ 456.51
+                  - cell [ref=f2e7550]:
+                    - button "Detalle" [ref=f2e7551] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7552] [cursor=pointer]
+                    - button "Editar" [ref=f2e7553] [cursor=pointer]
+                    - button "Baja" [ref=f2e7554] [cursor=pointer]
+                - row [ref=f2e7555]:
+                  - cell [ref=f2e7556]:
+                    - strong [ref=f2e7557]: PUL-4000LTS-38
+                  - cell [ref=f2e7558]:
+                    - button "PULMÓN 4000LTS 3/8\"" [ref=f2e7559] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7560]:
+                    - text: MINERIA
+                    - generic [ref=f2e7561]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7562]':
+                    - generic [ref=f2e7563]: "BOM: —"
+                    - generic [ref=f2e7564]: "Plano: —"
+                  - cell "PUL-4000LTS-38 S/ 671.19" [ref=f2e7565]:
+                    - generic [ref=f2e7566]:
+                      - strong [ref=f2e7567]: PUL-4000LTS-38
+                      - generic [ref=f2e7568]: S/ 671.19
+                  - cell [ref=f2e7569]:
+                    - button "Detalle" [ref=f2e7570] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7571] [cursor=pointer]
+                    - button "Editar" [ref=f2e7572] [cursor=pointer]
+                    - button "Baja" [ref=f2e7573] [cursor=pointer]
+                - row [ref=f2e7574]:
+                  - cell [ref=f2e7575]:
+                    - strong [ref=f2e7576]: PUL-5000LTS
+                  - cell [ref=f2e7577]:
+                    - button "PULMÓN 5000LTS" [ref=f2e7578] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7579]:
+                    - text: MINERIA
+                    - generic [ref=f2e7580]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7581]':
+                    - generic [ref=f2e7582]: "BOM: —"
+                    - generic [ref=f2e7583]: "Plano: —"
+                  - cell "PUL-5000LTS S/ 1,115.32" [ref=f2e7584]:
+                    - generic [ref=f2e7585]:
+                      - strong [ref=f2e7586]: PUL-5000LTS
+                      - generic [ref=f2e7587]: S/ 1,115.32
+                  - cell [ref=f2e7588]:
+                    - button "Detalle" [ref=f2e7589] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7590] [cursor=pointer]
+                    - button "Editar" [ref=f2e7591] [cursor=pointer]
+                    - button "Baja" [ref=f2e7592] [cursor=pointer]
+                - row [ref=f2e7593]:
+                  - cell [ref=f2e7594]:
+                    - strong [ref=f2e7595]: PUL-600LTS
+                  - cell [ref=f2e7596]:
+                    - button "PULMÓN 600LTS" [ref=f2e7597] [cursor=pointer]
+                  - cell "MINERIA PRESIÓN" [ref=f2e7598]:
+                    - text: MINERIA
+                    - generic [ref=f2e7599]: PRESIÓN
+                  - 'cell "BOM: — Plano: —" [ref=f2e7600]':
+                    - generic [ref=f2e7601]: "BOM: —"
+                    - generic [ref=f2e7602]: "Plano: —"
+                  - cell "PUL-600LTS S/ 707.97" [ref=f2e7603]:
+                    - generic [ref=f2e7604]:
+                      - strong [ref=f2e7605]: PUL-600LTS
+                      - generic [ref=f2e7606]: S/ 707.97
+                  - cell [ref=f2e7607]:
+                    - button "Detalle" [ref=f2e7608] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7609] [cursor=pointer]
+                    - button "Editar" [ref=f2e7610] [cursor=pointer]
+                    - button "Baja" [ref=f2e7611] [cursor=pointer]
+                - row [ref=f2e7612]:
+                  - cell [ref=f2e7613]:
+                    - strong [ref=f2e7614]: RASTLL
+                  - cell [ref=f2e7615]:
+                    - button "RASTRILLO" [ref=f2e7616] [cursor=pointer]
+                  - cell "INDUSTRIA HERRAMIENTA" [ref=f2e7617]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7618]: HERRAMIENTA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7619]':
+                    - generic [ref=f2e7620]: "BOM: —"
+                    - generic [ref=f2e7621]: "Plano: —"
+                  - cell "RASTLL S/ 268.36" [ref=f2e7622]:
+                    - generic [ref=f2e7623]:
+                      - strong [ref=f2e7624]: RASTLL
+                      - generic [ref=f2e7625]: S/ 268.36
+                  - cell [ref=f2e7626]:
+                    - button "Detalle" [ref=f2e7627] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7628] [cursor=pointer]
+                    - button "Editar" [ref=f2e7629] [cursor=pointer]
+                    - button "Baja" [ref=f2e7630] [cursor=pointer]
+                - row [ref=f2e7631]:
+                  - cell [ref=f2e7632]:
+                    - strong [ref=f2e7633]: REFOR-CARRT
+                  - cell [ref=f2e7634]:
+                    - button "REFORZAMIENTO CARRETILLA" [ref=f2e7635] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7636]:
+                    - text: MINERIA
+                    - generic [ref=f2e7637]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7638]':
+                    - generic [ref=f2e7639]: "BOM: —"
+                    - generic [ref=f2e7640]: "Plano: —"
+                  - cell "REFOR-CARRT S/ 685.48" [ref=f2e7641]:
+                    - generic [ref=f2e7642]:
+                      - strong [ref=f2e7643]: REFOR-CARRT
+                      - generic [ref=f2e7644]: S/ 685.48
+                  - cell [ref=f2e7645]:
+                    - button "Detalle" [ref=f2e7646] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7647] [cursor=pointer]
+                    - button "Editar" [ref=f2e7648] [cursor=pointer]
+                    - button "Baja" [ref=f2e7649] [cursor=pointer]
+                - row [ref=f2e7650]:
+                  - cell [ref=f2e7651]:
+                    - strong [ref=f2e7652]: REFOR-CORV
+                  - cell [ref=f2e7653]:
+                    - button "REFORZAMIENTO CORVINA" [ref=f2e7654] [cursor=pointer]
+                  - cell "INDUSTRIA HERRAMIENTA" [ref=f2e7655]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7656]: HERRAMIENTA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7657]':
+                    - generic [ref=f2e7658]: "BOM: —"
+                    - generic [ref=f2e7659]: "Plano: —"
+                  - cell "REFOR-CORV S/ 517.97" [ref=f2e7660]:
+                    - generic [ref=f2e7661]:
+                      - strong [ref=f2e7662]: REFOR-CORV
+                      - generic [ref=f2e7663]: S/ 517.97
+                  - cell [ref=f2e7664]:
+                    - button "Detalle" [ref=f2e7665] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7666] [cursor=pointer]
+                    - button "Editar" [ref=f2e7667] [cursor=pointer]
+                    - button "Baja" [ref=f2e7668] [cursor=pointer]
+                - row [ref=f2e7669]:
+                  - cell [ref=f2e7670]:
+                    - strong [ref=f2e7671]: SKY-MIN-0.3T
+                  - cell [ref=f2e7672]:
+                    - button "SKY MINERO 300KG" [ref=f2e7673] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7674]:
+                    - text: MINERIA
+                    - generic [ref=f2e7675]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7676]':
+                    - generic [ref=f2e7677]: "BOM: —"
+                    - generic [ref=f2e7678]: "Plano: —"
+                  - cell "SKY-MIN-0.3T S/ 2,519.74" [ref=f2e7679]:
+                    - generic [ref=f2e7680]:
+                      - strong [ref=f2e7681]: SKY-MIN-0.3T
+                      - generic [ref=f2e7682]: S/ 2,519.74
+                  - cell [ref=f2e7683]:
+                    - button "Detalle" [ref=f2e7684] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7685] [cursor=pointer]
+                    - button "Editar" [ref=f2e7686] [cursor=pointer]
+                    - button "Baja" [ref=f2e7687] [cursor=pointer]
+                - row [ref=f2e7688]:
+                  - cell [ref=f2e7689]:
+                    - strong [ref=f2e7690]: SKY-MIN-1T
+                  - cell [ref=f2e7691]:
+                    - button "SKY MINERO 1000KG" [ref=f2e7692] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7693]:
+                    - text: MINERIA
+                    - generic [ref=f2e7694]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7695]':
+                    - generic [ref=f2e7696]: "BOM: —"
+                    - generic [ref=f2e7697]: "Plano: —"
+                  - cell "SKY-MIN-1T S/ 362.69" [ref=f2e7698]:
+                    - generic [ref=f2e7699]:
+                      - strong [ref=f2e7700]: SKY-MIN-1T
+                      - generic [ref=f2e7701]: S/ 362.69
+                  - cell [ref=f2e7702]:
+                    - button "Detalle" [ref=f2e7703] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7704] [cursor=pointer]
+                    - button "Editar" [ref=f2e7705] [cursor=pointer]
+                    - button "Baja" [ref=f2e7706] [cursor=pointer]
+                - row [ref=f2e7707]:
+                  - cell [ref=f2e7708]:
+                    - strong [ref=f2e7709]: TOR-06
+                  - cell [ref=f2e7710]:
+                    - button "TORNILLO 06\"" [ref=f2e7711] [cursor=pointer]
+                  - cell "INDUSTRIA HERRAMIENTA" [ref=f2e7712]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7713]: HERRAMIENTA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7714]':
+                    - generic [ref=f2e7715]: "BOM: —"
+                    - generic [ref=f2e7716]: "Plano: —"
+                  - cell "TOR-06 S/ 2,132.00" [ref=f2e7717]:
+                    - generic [ref=f2e7718]:
+                      - strong [ref=f2e7719]: TOR-06
+                      - generic [ref=f2e7720]: S/ 2,132.00
+                  - cell [ref=f2e7721]:
+                    - button "Detalle" [ref=f2e7722] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7723] [cursor=pointer]
+                    - button "Editar" [ref=f2e7724] [cursor=pointer]
+                    - button "Baja" [ref=f2e7725] [cursor=pointer]
+                - row [ref=f2e7726]:
+                  - cell [ref=f2e7727]:
+                    - strong [ref=f2e7728]: TOR-08
+                  - cell [ref=f2e7729]:
+                    - button "TORNILLO 08\"" [ref=f2e7730] [cursor=pointer]
+                  - cell "INDUSTRIA HERRAMIENTA" [ref=f2e7731]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7732]: HERRAMIENTA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7733]':
+                    - generic [ref=f2e7734]: "BOM: —"
+                    - generic [ref=f2e7735]: "Plano: —"
+                  - cell "TOR-08 S/ 598.91" [ref=f2e7736]:
+                    - generic [ref=f2e7737]:
+                      - strong [ref=f2e7738]: TOR-08
+                      - generic [ref=f2e7739]: S/ 598.91
+                  - cell [ref=f2e7740]:
+                    - button "Detalle" [ref=f2e7741] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7742] [cursor=pointer]
+                    - button "Editar" [ref=f2e7743] [cursor=pointer]
+                    - button "Baja" [ref=f2e7744] [cursor=pointer]
+                - row [ref=f2e7745]:
+                  - cell [ref=f2e7746]:
+                    - strong [ref=f2e7747]: TOR-12
+                  - cell [ref=f2e7748]:
+                    - button "TORNILLO 12\"" [ref=f2e7749] [cursor=pointer]
+                  - cell "INDUSTRIA HERRAMIENTA" [ref=f2e7750]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7751]: HERRAMIENTA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7752]':
+                    - generic [ref=f2e7753]: "BOM: —"
+                    - generic [ref=f2e7754]: "Plano: —"
+                  - cell "TOR-12 S/ 322.00" [ref=f2e7755]:
+                    - generic [ref=f2e7756]:
+                      - strong [ref=f2e7757]: TOR-12
+                      - generic [ref=f2e7758]: S/ 322.00
+                  - cell [ref=f2e7759]:
+                    - button "Detalle" [ref=f2e7760] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7761] [cursor=pointer]
+                    - button "Editar" [ref=f2e7762] [cursor=pointer]
+                    - button "Baja" [ref=f2e7763] [cursor=pointer]
+                - row [ref=f2e7764]:
+                  - cell [ref=f2e7765]:
+                    - strong [ref=f2e7766]: TOR-434
+                  - cell [ref=f2e7767]:
+                    - button "TORNILLO 04 3/4\"" [ref=f2e7768] [cursor=pointer]
+                  - cell "INDUSTRIA HERRAMIENTA" [ref=f2e7769]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7770]: HERRAMIENTA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7771]':
+                    - generic [ref=f2e7772]: "BOM: —"
+                    - generic [ref=f2e7773]: "Plano: —"
+                  - cell "TOR-434 S/ 427.40" [ref=f2e7774]:
+                    - generic [ref=f2e7775]:
+                      - strong [ref=f2e7776]: TOR-434
+                      - generic [ref=f2e7777]: S/ 427.40
+                  - cell [ref=f2e7778]:
+                    - button "Detalle" [ref=f2e7779] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7780] [cursor=pointer]
+                    - button "Editar" [ref=f2e7781] [cursor=pointer]
+                    - button "Baja" [ref=f2e7782] [cursor=pointer]
+                - row [ref=f2e7783]:
+                  - cell [ref=f2e7784]:
+                    - strong [ref=f2e7785]: TRP-1B
+                  - cell [ref=f2e7786]:
+                    - button "TROMPO 1 BOLSA" [ref=f2e7787] [cursor=pointer]
+                  - cell "CONSTRUCCIÓN MAQUINARIA" [ref=f2e7788]:
+                    - text: CONSTRUCCIÓN
+                    - generic [ref=f2e7789]: MAQUINARIA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7790]':
+                    - generic [ref=f2e7791]: "BOM: —"
+                    - generic [ref=f2e7792]: "Plano: —"
+                  - cell "TRP-1B S/ 293.60" [ref=f2e7793]:
+                    - generic [ref=f2e7794]:
+                      - strong [ref=f2e7795]: TRP-1B
+                      - generic [ref=f2e7796]: S/ 293.60
+                  - cell [ref=f2e7797]:
+                    - button "Detalle" [ref=f2e7798] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7799] [cursor=pointer]
+                    - button "Editar" [ref=f2e7800] [cursor=pointer]
+                    - button "Baja" [ref=f2e7801] [cursor=pointer]
+                - row [ref=f2e7802]:
+                  - cell [ref=f2e7803]:
+                    - strong [ref=f2e7804]: UÑ-MONTC
+                  - cell [ref=f2e7805]:
+                    - button "UÑAS MONTACARGA" [ref=f2e7806] [cursor=pointer]
+                  - cell "INDUSTRIA BASE" [ref=f2e7807]:
+                    - text: INDUSTRIA
+                    - generic [ref=f2e7808]: BASE
+                  - 'cell "BOM: — Plano: —" [ref=f2e7809]':
+                    - generic [ref=f2e7810]: "BOM: —"
+                    - generic [ref=f2e7811]: "Plano: —"
+                  - cell "UÑ-MONTC S/ 1,935.10" [ref=f2e7812]:
+                    - generic [ref=f2e7813]:
+                      - strong [ref=f2e7814]: UÑ-MONTC
+                      - generic [ref=f2e7815]: S/ 1,935.10
+                  - cell [ref=f2e7816]:
+                    - button "Detalle" [ref=f2e7817] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7818] [cursor=pointer]
+                    - button "Editar" [ref=f2e7819] [cursor=pointer]
+                    - button "Baja" [ref=f2e7820] [cursor=pointer]
+                - row [ref=f2e7821]:
+                  - cell [ref=f2e7822]:
+                    - strong [ref=f2e7823]: WIN-CA03HP
+                  - cell [ref=f2e7824]:
+                    - button "WINCHE C/A 03HP" [ref=f2e7825] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7826]:
+                    - text: MINERIA
+                    - generic [ref=f2e7827]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7828]':
+                    - generic [ref=f2e7829]: "BOM: —"
+                    - generic [ref=f2e7830]: "Plano: —"
+                  - cell "WIN-CA03HP S/ 395.49" [ref=f2e7831]:
+                    - generic [ref=f2e7832]:
+                      - strong [ref=f2e7833]: WIN-CA03HP
+                      - generic [ref=f2e7834]: S/ 395.49
+                  - cell [ref=f2e7835]:
+                    - button "Detalle" [ref=f2e7836] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7837] [cursor=pointer]
+                    - button "Editar" [ref=f2e7838] [cursor=pointer]
+                    - button "Baja" [ref=f2e7839] [cursor=pointer]
+                - row [ref=f2e7840]:
+                  - cell [ref=f2e7841]:
+                    - strong [ref=f2e7842]: WIN-CA05HP
+                  - cell [ref=f2e7843]:
+                    - button "WINCHE C/A 05HP" [ref=f2e7844] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7845]:
+                    - text: MINERIA
+                    - generic [ref=f2e7846]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7847]':
+                    - generic [ref=f2e7848]: "BOM: —"
+                    - generic [ref=f2e7849]: "Plano: —"
+                  - cell "WIN-CA05HP S/ 362.20" [ref=f2e7850]:
+                    - generic [ref=f2e7851]:
+                      - strong [ref=f2e7852]: WIN-CA05HP
+                      - generic [ref=f2e7853]: S/ 362.20
+                  - cell [ref=f2e7854]:
+                    - button "Detalle" [ref=f2e7855] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7856] [cursor=pointer]
+                    - button "Editar" [ref=f2e7857] [cursor=pointer]
+                    - button "Baja" [ref=f2e7858] [cursor=pointer]
+                - row [ref=f2e7859]:
+                  - cell [ref=f2e7860]:
+                    - strong [ref=f2e7861]: WIN-CA07HP
+                  - cell [ref=f2e7862]:
+                    - button "WINCHE C/A 07HP" [ref=f2e7863] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7864]:
+                    - text: MINERIA
+                    - generic [ref=f2e7865]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7866]':
+                    - generic [ref=f2e7867]: "BOM: —"
+                    - generic [ref=f2e7868]: "Plano: —"
+                  - cell "WIN-CA07HP S/ 810.93" [ref=f2e7869]:
+                    - generic [ref=f2e7870]:
+                      - strong [ref=f2e7871]: WIN-CA07HP
+                      - generic [ref=f2e7872]: S/ 810.93
+                  - cell [ref=f2e7873]:
+                    - button "Detalle" [ref=f2e7874] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7875] [cursor=pointer]
+                    - button "Editar" [ref=f2e7876] [cursor=pointer]
+                    - button "Baja" [ref=f2e7877] [cursor=pointer]
+                - row [ref=f2e7878]:
+                  - cell [ref=f2e7879]:
+                    - strong [ref=f2e7880]: WIN-CA10HP
+                  - cell [ref=f2e7881]:
+                    - button "WINCHE C/A 10HP REFORZADO" [ref=f2e7882] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7883]:
+                    - text: MINERIA
+                    - generic [ref=f2e7884]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7885]':
+                    - generic [ref=f2e7886]: "BOM: —"
+                    - generic [ref=f2e7887]: "Plano: —"
+                  - cell "WIN-CA10HP S/ 1,390.35" [ref=f2e7888]:
+                    - generic [ref=f2e7889]:
+                      - strong [ref=f2e7890]: WIN-CA10HP
+                      - generic [ref=f2e7891]: S/ 1,390.35
+                  - cell [ref=f2e7892]:
+                    - button "Detalle" [ref=f2e7893] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7894] [cursor=pointer]
+                    - button "Editar" [ref=f2e7895] [cursor=pointer]
+                    - button "Baja" [ref=f2e7896] [cursor=pointer]
+                - row [ref=f2e7897]:
+                  - cell [ref=f2e7898]:
+                    - strong [ref=f2e7899]: WIN-CA10HP-STD
+                  - cell [ref=f2e7900]:
+                    - button "WINCHE C/A 10HP ESTANDAR" [ref=f2e7901] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7902]:
+                    - text: MINERIA
+                    - generic [ref=f2e7903]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7904]':
+                    - generic [ref=f2e7905]: "BOM: —"
+                    - generic [ref=f2e7906]: "Plano: —"
+                  - cell "WIN-CA10HP-STD S/ 1,068.00" [ref=f2e7907]:
+                    - generic [ref=f2e7908]:
+                      - strong [ref=f2e7909]: WIN-CA10HP-STD
+                      - generic [ref=f2e7910]: S/ 1,068.00
+                  - cell [ref=f2e7911]:
+                    - button "Detalle" [ref=f2e7912] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7913] [cursor=pointer]
+                    - button "Editar" [ref=f2e7914] [cursor=pointer]
+                    - button "Baja" [ref=f2e7915] [cursor=pointer]
+                - row [ref=f2e7916]:
+                  - cell [ref=f2e7917]:
+                    - strong [ref=f2e7918]: WIN-CA15HP-STD
+                  - cell [ref=f2e7919]:
+                    - button "WINCHE C/A 15HP ESTANDAR" [ref=f2e7920] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7921]:
+                    - text: MINERIA
+                    - generic [ref=f2e7922]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7923]':
+                    - generic [ref=f2e7924]: "BOM: —"
+                    - generic [ref=f2e7925]: "Plano: —"
+                  - cell "WIN-CA15HP-STD S/ 413.90" [ref=f2e7926]:
+                    - generic [ref=f2e7927]:
+                      - strong [ref=f2e7928]: WIN-CA15HP-STD
+                      - generic [ref=f2e7929]: S/ 413.90
+                  - cell [ref=f2e7930]:
+                    - button "Detalle" [ref=f2e7931] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7932] [cursor=pointer]
+                    - button "Editar" [ref=f2e7933] [cursor=pointer]
+                    - button "Baja" [ref=f2e7934] [cursor=pointer]
+                - row [ref=f2e7935]:
+                  - cell [ref=f2e7936]:
+                    - strong [ref=f2e7937]: WIN-CA20HP
+                  - cell [ref=f2e7938]:
+                    - button "WINCHE C/A 20HP" [ref=f2e7939] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7940]:
+                    - text: MINERIA
+                    - generic [ref=f2e7941]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7942]':
+                    - generic [ref=f2e7943]: "BOM: —"
+                    - generic [ref=f2e7944]: "Plano: —"
+                  - cell "WIN-CA20HP S/ 703.50" [ref=f2e7945]:
+                    - generic [ref=f2e7946]:
+                      - strong [ref=f2e7947]: WIN-CA20HP
+                      - generic [ref=f2e7948]: S/ 703.50
+                  - cell [ref=f2e7949]:
+                    - button "Detalle" [ref=f2e7950] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7951] [cursor=pointer]
+                    - button "Editar" [ref=f2e7952] [cursor=pointer]
+                    - button "Baja" [ref=f2e7953] [cursor=pointer]
+                - row [ref=f2e7954]:
+                  - cell [ref=f2e7955]:
+                    - strong [ref=f2e7956]: WIN-CCG-DCRT
+                  - cell [ref=f2e7957]:
+                    - button "WINCHE C/C GND DOBLE CARRETE" [ref=f2e7958] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7959]:
+                    - text: MINERIA
+                    - generic [ref=f2e7960]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7961]':
+                    - generic [ref=f2e7962]: "BOM: —"
+                    - generic [ref=f2e7963]: "Plano: —"
+                  - cell "WIN-CCG-DCRT S/ 486.39" [ref=f2e7964]:
+                    - generic [ref=f2e7965]:
+                      - strong [ref=f2e7966]: WIN-CCG-DCRT
+                      - generic [ref=f2e7967]: S/ 486.39
+                  - cell [ref=f2e7968]:
+                    - button "Detalle" [ref=f2e7969] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7970] [cursor=pointer]
+                    - button "Editar" [ref=f2e7971] [cursor=pointer]
+                    - button "Baja" [ref=f2e7972] [cursor=pointer]
+                - row [ref=f2e7973]:
+                  - cell [ref=f2e7974]:
+                    - strong [ref=f2e7975]: WIN-CCG-RFD
+                  - cell [ref=f2e7976]:
+                    - button "WINCHE C/C GND REFORZADO" [ref=f2e7977] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7978]:
+                    - text: MINERIA
+                    - generic [ref=f2e7979]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7980]':
+                    - generic [ref=f2e7981]: "BOM: —"
+                    - generic [ref=f2e7982]: "Plano: —"
+                  - cell "WIN-CCG-RFD S/ 304.20" [ref=f2e7983]:
+                    - generic [ref=f2e7984]:
+                      - strong [ref=f2e7985]: WIN-CCG-RFD
+                      - generic [ref=f2e7986]: S/ 304.20
+                  - cell [ref=f2e7987]:
+                    - button "Detalle" [ref=f2e7988] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e7989] [cursor=pointer]
+                    - button "Editar" [ref=f2e7990] [cursor=pointer]
+                    - button "Baja" [ref=f2e7991] [cursor=pointer]
+                - row [ref=f2e7992]:
+                  - cell [ref=f2e7993]:
+                    - strong [ref=f2e7994]: WIN-CCG-STAND
+                  - cell [ref=f2e7995]:
+                    - button "WINCHE C/C GND ESTANDAR" [ref=f2e7996] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e7997]:
+                    - text: MINERIA
+                    - generic [ref=f2e7998]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e7999]':
+                    - generic [ref=f2e8000]: "BOM: —"
+                    - generic [ref=f2e8001]: "Plano: —"
+                  - cell "WIN-CCG-STAND S/ 415.13" [ref=f2e8002]:
+                    - generic [ref=f2e8003]:
+                      - strong [ref=f2e8004]: WIN-CCG-STAND
+                      - generic [ref=f2e8005]: S/ 415.13
+                  - cell [ref=f2e8006]:
+                    - button "Detalle" [ref=f2e8007] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e8008] [cursor=pointer]
+                    - button "Editar" [ref=f2e8009] [cursor=pointer]
+                    - button "Baja" [ref=f2e8010] [cursor=pointer]
+                - row [ref=f2e8011]:
+                  - cell [ref=f2e8012]:
+                    - strong [ref=f2e8013]: WIN-CCP-STAND
+                  - cell [ref=f2e8014]:
+                    - button "WINCHE C/C PEQ ESTANDAR" [ref=f2e8015] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e8016]:
+                    - text: MINERIA
+                    - generic [ref=f2e8017]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e8018]':
+                    - generic [ref=f2e8019]: "BOM: —"
+                    - generic [ref=f2e8020]: "Plano: —"
+                  - cell "WIN-CCP-STAND S/ 303.43" [ref=f2e8021]:
+                    - generic [ref=f2e8022]:
+                      - strong [ref=f2e8023]: WIN-CCP-STAND
+                      - generic [ref=f2e8024]: S/ 303.43
+                  - cell [ref=f2e8025]:
+                    - button "Detalle" [ref=f2e8026] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e8027] [cursor=pointer]
+                    - button "Editar" [ref=f2e8028] [cursor=pointer]
+                    - button "Baja" [ref=f2e8029] [cursor=pointer]
+                - row [ref=f2e8030]:
+                  - cell [ref=f2e8031]:
+                    - strong [ref=f2e8032]: WIN-MR03HP
+                  - cell [ref=f2e8033]:
+                    - button "WINCHE M/R 03HP" [ref=f2e8034] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e8035]:
+                    - text: MINERIA
+                    - generic [ref=f2e8036]: CARGA
+                  - 'cell "BOM: BOM-WIN03 Plano: PL-WIN03" [ref=f2e8037]':
+                    - generic [ref=f2e8038]: "BOM: BOM-WIN03"
+                    - generic [ref=f2e8039]: "Plano: PL-WIN03"
+                  - cell "WIN-MR03HP S/ 1,235.95" [ref=f2e8040]:
+                    - generic [ref=f2e8041]:
+                      - strong [ref=f2e8042]: WIN-MR03HP
+                      - generic [ref=f2e8043]: S/ 1,235.95
+                  - cell [ref=f2e8044]:
+                    - button "Detalle" [ref=f2e8045] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e8046] [cursor=pointer]
+                    - button "Editar" [ref=f2e8047] [cursor=pointer]
+                    - button "Baja" [ref=f2e8048] [cursor=pointer]
+                - row [ref=f2e8049]:
+                  - cell [ref=f2e8050]:
+                    - strong [ref=f2e8051]: WIN-MR05HP
+                  - cell [ref=f2e8052]:
+                    - button "WINCHE M/R 05HP" [ref=f2e8053] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e8054]:
+                    - text: MINERIA
+                    - generic [ref=f2e8055]: CARGA
+                  - 'cell "BOM: BOM-WIN05 Plano: PL-WIN05" [ref=f2e8056]':
+                    - generic [ref=f2e8057]: "BOM: BOM-WIN05"
+                    - generic [ref=f2e8058]: "Plano: PL-WIN05"
+                  - cell "WIN-MR05HP S/ 2,512.20" [ref=f2e8059]:
+                    - generic [ref=f2e8060]:
+                      - strong [ref=f2e8061]: WIN-MR05HP
+                      - generic [ref=f2e8062]: S/ 2,512.20
+                  - cell [ref=f2e8063]:
+                    - button "Detalle" [ref=f2e8064] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e8065] [cursor=pointer]
+                    - button "Editar" [ref=f2e8066] [cursor=pointer]
+                    - button "Baja" [ref=f2e8067] [cursor=pointer]
+                - row [ref=f2e8068]:
+                  - cell [ref=f2e8069]:
+                    - strong [ref=f2e8070]: WIN-MR07HP
+                  - cell [ref=f2e8071]:
+                    - button "WINCHE M/R 07HP" [ref=f2e8072] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e8073]:
+                    - text: MINERIA
+                    - generic [ref=f2e8074]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e8075]':
+                    - generic [ref=f2e8076]: "BOM: —"
+                    - generic [ref=f2e8077]: "Plano: —"
+                  - cell "WIN-MR07HP S/ 298.50" [ref=f2e8078]:
+                    - generic [ref=f2e8079]:
+                      - strong [ref=f2e8080]: WIN-MR07HP
+                      - generic [ref=f2e8081]: S/ 298.50
+                  - cell [ref=f2e8082]:
+                    - button "Detalle" [ref=f2e8083] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e8084] [cursor=pointer]
+                    - button "Editar" [ref=f2e8085] [cursor=pointer]
+                    - button "Baja" [ref=f2e8086] [cursor=pointer]
+                - row [ref=f2e8087]:
+                  - cell [ref=f2e8088]:
+                    - strong [ref=f2e8089]: WIN-MR10HP
+                  - cell [ref=f2e8090]:
+                    - button "WINCHE M/R 10HP" [ref=f2e8091] [cursor=pointer]
+                  - cell "MINERIA CARGA" [ref=f2e8092]:
+                    - text: MINERIA
+                    - generic [ref=f2e8093]: CARGA
+                  - 'cell "BOM: — Plano: —" [ref=f2e8094]':
+                    - generic [ref=f2e8095]: "BOM: —"
+                    - generic [ref=f2e8096]: "Plano: —"
+                  - cell "WIN-MR10HP S/ 312.75" [ref=f2e8097]:
+                    - generic [ref=f2e8098]:
+                      - strong [ref=f2e8099]: WIN-MR10HP
+                      - generic [ref=f2e8100]: S/ 312.75
+                  - cell [ref=f2e8101]:
+                    - button "Detalle" [ref=f2e8102] [cursor=pointer]
+                    - button "Tiempos" [ref=f2e8103] [cursor=pointer]
+                    - button "Editar" [ref=f2e8104] [cursor=pointer]
+                    - button "Baja" [ref=f2e8105] [cursor=pointer]
+  - generic: Modelo creado.

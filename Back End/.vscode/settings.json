@@ -1,0 +1,5 @@
+{
+  "java.compile.nullAnalysis.mode": "disabled",
+  "java.debug.settings.onBuildFailureProceed": true,
+  "postman.settings.dotenv-detection-notification-visibility": false
+}

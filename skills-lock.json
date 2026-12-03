@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skills": {
+    "design-systems-frontend-architecture": {
+      "source": "hueyexe/frontend-agent-skills",
+      "sourceType": "github",
+      "skillPath": "design-systems-frontend-architecture/SKILL.md",
+      "computedHash": "2e1f63f5799073970e208c99637f290f23d1d3e8567ce52e117725bb32e34052"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "computedHash": "b146008599c31057cef1c145774cea5d5afb30e8f43fa802e47a4b461419aaaf"
+    },
+    "frontend-architecture": {
+      "source": "manutej/luxor-claude-marketplace",
+      "sourceType": "github",
+      "skillPath": "plugins/luxor-frontend-essentials/skills/frontend-architecture/SKILL.md",
+      "computedHash": "5e62e93d1705e62556448ef287f75eeb6b0331c13d4b5f1f2475f432c551cc00"
+    },
+    "frontend-js-best-practices": {
+      "source": "sergiodxa/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-js-best-practices/SKILL.md",
+      "computedHash": "3beb481cbb64ca5fe6908211cfe5868b2fbece9ba1938d52184067fb43e6e283"
+    },
+    "mysql-patterns": {
+      "source": "affaan-m/ecc",
+      "sourceType": "github",
+      "skillPath": "skills/mysql-patterns/SKILL.md",
+      "computedHash": "b65108a285e00639f5e3e5acffa942d79a1a823ecc843f8c8f062cffea3f4576"
+    },
+    "solid": {
+      "source": "ramziddin/solid-skills",
+      "sourceType": "github",
+      "skillPath": "skills/solid/SKILL.md",
+      "computedHash": "9f4c0fe1cfbc7b5c480ad492e6b8cc5af52d5531edbabe4dfb359d92f6732f45"
+    },
+    "springboot-patterns": {
+      "source": "affaan-m/ecc",
+      "sourceType": "github",
+      "skillPath": "skills/springboot-patterns/SKILL.md",
+      "computedHash": "5902ed569b83996c1c3cc48d973f35702fadec46445a2988847d4ed725b488c5"
+    },
+    "state-management": {
+      "source": "jacob-balslev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-engineering/state-management/SKILL.md",
+      "computedHash": "ad229f7f231e34cf5e5b05a4b0c929be917bbc5ac2df8a6590c2a390a21f3cc8"
+    },
+    "vanilla-web": {
+      "source": "janjaszczak/cursor",
+      "sourceType": "github",
+      "skillPath": "skills/vanilla-web/SKILL.md",
+      "computedHash": "57b8fdfc7a2fe95f89346b3b1bb1bee23d7725e63cb340ed62866b5221d5bfac"
+    }
+  }
+}

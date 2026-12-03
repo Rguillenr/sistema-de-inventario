@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HRG Construmet · Gestión de planta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=20261020-modular-css" />
+    <link rel="stylesheet" href="css/modules/purchases.css?v=20261019" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-brand">
+          <div class="mark"><span>HRG</span></div>
+          <div>
+            <strong>HRG Construmet</strong><small>Gestión de planta</small>
+          </div>
+        </div>
+        <div class="nav-group-label">PRINCIPAL</div>
+        <a href="#" class="nav-link active" data-view="inicio"><span class="ico">&#8962;</span> Principal</a>
+        <div class="nav-group-label">COMERCIAL</div>
+        <a href="#" class="nav-link" data-view="pedidos"><span class="ico">&#9776;</span> Pedidos</a>
+        <div class="nav-group-label">CAT&Aacute;LOGOS</div>
+        <a href="#" class="nav-link" data-view="productos"><span class="ico">&#9638;</span> Productos</a>
+        <a href="#" class="nav-link" data-view="clientes"><span class="ico">&#9818;</span> Clientes</a>
+        <a href="#" class="nav-link" data-view="proveedores"><span class="ico">&#9878;</span> Proveedores</a>
+        <div class="nav-group-label">ABASTECIMIENTO</div>
+        <a href="#" class="nav-link" data-view="compras"><span class="ico">&#128722;</span> Compras</a>
+        <div class="nav-group-label">ALMAC&Eacute;N</div>
+        <a href="#" class="nav-link" data-view="almacen"><span class="ico">&#9636;</span> Inventario de almac&eacute;n</a>
+        <a href="#" class="nav-link" data-view="registroInv"><span class="ico">&#8801;</span> Registro de inventario</a>
+        <div class="nav-group-label">PRODUCCI&Oacute;N</div>
+        <a href="#" class="nav-link" data-view="produccion"><span class="ico">&#9633;</span> Planes y &oacute;rdenes (PMP)</a>
+        <a href="#" class="nav-link" data-view="inventarioProduccion"><span class="ico">&#9636;</span> Inventario de producci&oacute;n</a>
+        <a href="#" class="nav-link" data-view="registrosProduccion"><span class="ico">&#8801;</span> Registros de producci&oacute;n</a>
+        <div class="nav-group-label">RECURSOS HUMANOS</div>
+        <a href="#" class="nav-link" data-view="personal"><span class="ico">&#9813;</span> Trabajadores</a>
+        <div class="nav-group-label">ADMINISTRACI&Oacute;N</div>
+        <a href="#" class="nav-link" data-view="usuarios"><span class="ico">&#9881;</span> Gesti&oacute;n de usuarios</a>
+        <div class="nav-group-label">AN&Aacute;LISIS</div>
+        <a href="#" class="nav-link" data-view="reportes"><span class="ico">&#9637;</span> Reportes</a>
+        <div class="sidebar-footer">
+          <a href="#" class="nav-link" id="logoutBtn"
+            ><span class="ico">⇥</span> Salir</a
+          >
+        </div>
+      </aside>
+
+      <div class="main-col">
+        <header class="topbar">
+          <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">
+            ☰
+          </button>
+          <div>
+            <h1 id="topbarTitle">Principal</h1>
+            <div class="sub" id="topbarSub">Vista en preparación</div>
+          </div>
+          <div class="topbar-right">
+            <span class="prototype-pill" id="connectionStatus"
+              >Conectando con el backend…</span
+            >
+            <button class="refresh-data-btn" id="refreshDataBtn" type="button" title="Volver a consultar los datos" aria-label="Actualizar datos">
+              <span aria-hidden="true">↻</span><span>Actualizar datos</span>
+            </button>
+            <div class="topbar-user">
+              <div class="avatar" id="userAvatar">HRG</div>
+              <div class="who">
+                <strong id="userName">Cargando usuario...</strong><span id="userRole">Cargando &aacute;rea...</span>
+              </div>
+            </div>
+          </div>
+        </header>
+        <main class="content" id="mainContent">
+          <div id="viewContent"></div>
+        </main>
+      </div>
+    </div>
+
+    <div
+      class="modal-overlay"
+      id="modalOverlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-box modal-wide">
+        <div class="modal-head">
+          <h3 id="modalTitle"></h3>
+          <button class="modal-close" data-close-modal aria-label="Cerrar">
+            ×
+          </button>
+        </div>
+        <form id="entityForm">
+          <div class="modal-body" id="modalBody"></div>
+          <div class="modal-foot">
+            <button type="button" class="btn-secondary" data-close-modal>
+              Cancelar</button
+            ><button type="submit" class="btn-accent" id="modalSave">
+              Guardar
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div
+      class="modal-overlay"
+      id="detailOverlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="detailTitle"
+    >
+      <div class="modal-box modal-wide">
+        <div class="modal-head">
+          <h3 id="detailTitle"></h3>
+          <button class="modal-close" data-close-detail aria-label="Cerrar">
+            ×
+          </button>
+        </div>
+        <div class="modal-body" id="detailBody"></div>
+        <div class="modal-foot">
+          <button class="btn-secondary" data-close-detail>Cerrar</button>
+        </div>
+      </div>
+    </div>
+    <div class="modal-overlay" id="confirmOverlay" role="alertdialog" aria-modal="true"
+      aria-labelledby="confirmTitle" aria-describedby="confirmMessage">
+      <div class="modal-box modal-confirm-box">
+        <div class="modal-head">
+          <h3 id="confirmTitle">Confirmar acción</h3>
+          <button class="modal-close" id="confirmCloseBtn" type="button" aria-label="Cerrar">×</button>
+        </div>
+        <div class="modal-body"><p id="confirmMessage" style="margin:0;line-height:1.6;"></p></div>
+        <div class="modal-foot">
+          <button class="btn-secondary" id="confirmCancelBtn" type="button">Cancelar</button>
+          <button class="btn-confirm-danger" id="confirmAcceptBtn" type="button">Confirmar</button>
+        </div>
+      </div>
+    </div>
+    <div class="toast" id="toast">
+      <span class="dot-ok"></span><span id="toastMsg"></span>
+    </div>
+    <script src="js/api.js?v=20261019-busqueda-stock"></script>
+    <script src="js/shared/format.js?v=20261020-modulos"></script>
+    <script src="js/shared/ui-feedback.js?v=20261020-modulos"></script>
+    <script src="js/shared/modal-manager.js?v=20261020-architecture"></script>
+    <script src="js/shared/file-download.js?v=20261020-notas-v2"></script>
+    <script src="js/app-navigation.js?v=20261020-notas-v2"></script>
+    <script src="js/app.js?v=20261020-notas-v2"></script>
+    <script src="js/app-bootstrap.js?v=20261020-modulos"></script>
+  </body>
+</html>

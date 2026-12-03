@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HRG Construmet — Iniciar sesión</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=20261020-modular-css" />
+  </head>
+  <body>
+    <div class="login-shell">
+      <!-- panel visual izquierdo -->
+      <div class="login-visual">
+        <div class="blueprint-grid"></div>
+        <div class="glow"></div>
+
+        <div class="login-brand">
+          <div class="mark"><span>HG</span></div>
+          <div class="name">
+            HRG Construmet<small>ERP de Gestion de Planta</small>
+          </div>
+        </div>
+
+        <div class="login-crate">
+          <svg
+            viewBox="0 0 220 140"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <rect
+              x="18"
+              y="40"
+              width="184"
+              height="86"
+              rx="2"
+              stroke="rgba(255,255,255,0.5)"
+              stroke-width="1.5"
+            />
+            <path
+              d="M18 40 L110 14 L202 40"
+              stroke="rgba(255,255,255,0.5)"
+              stroke-width="1.5"
+            />
+            <path
+              d="M18 40 L110 66 L202 40"
+              stroke="rgba(255,255,255,0.35)"
+              stroke-width="1.5"
+            />
+            <line
+              x1="110"
+              y1="14"
+              x2="110"
+              y2="66"
+              stroke="rgba(255,255,255,0.35)"
+              stroke-width="1.5"
+            />
+            <line
+              x1="110"
+              y1="66"
+              x2="110"
+              y2="126"
+              stroke="rgba(255,255,255,0.5)"
+              stroke-width="1.5"
+            />
+            <circle cx="110" cy="66" r="3.5" fill="#E2A33B" />
+            <line
+              x1="18"
+              y1="40"
+              x2="18"
+              y2="126"
+              stroke="rgba(255,255,255,0.5)"
+              stroke-width="1.5"
+            />
+            <line
+              x1="202"
+              y1="40"
+              x2="202"
+              y2="126"
+              stroke="rgba(255,255,255,0.5)"
+              stroke-width="1.5"
+            />
+          </svg>
+        </div>
+      </div>
+
+      <!-- panel de login -->
+      <div class="login-panel">
+        <div class="login-form-wrap">
+          <div class="mobile-brand">
+            <div class="mark"><span>HG</span></div>
+            <strong>HRG Construmet</strong>
+          </div>
+
+          <h2>Iniciar sesión</h2>
+          <div class="login-error" id="loginError"></div>
+
+          <form id="loginForm" novalidate>
+            <div class="field">
+              <label for="username">Usuario</label>
+              <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="admin"
+                autocomplete="username"
+              />
+            </div>
+            <div class="field">
+              <label for="password">Contraseña</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="••••••••"
+                autocomplete="current-password"
+              />
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="loginSubmit">
+              Ingresar
+            </button>
+          </form>
+
+        </div>
+      </div>
+    </div>
+
+    <script src="js/api.js?v=20261015-simulacion-capacidad-personal"></script>
+    <script src="js/login.js"></script>
+  </body>
+</html>

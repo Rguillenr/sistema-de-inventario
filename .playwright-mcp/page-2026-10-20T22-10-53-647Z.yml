@@ -1,0 +1,111 @@
+- generic [ref=f2e2]:
+  - complementary [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - generic [ref=f2e5]: HRG
+      - generic [ref=f2e7]:
+        - strong [ref=f2e8]: HRG Construmet
+        - text: Gestión de planta
+    - generic [ref=f2e9]: PRINCIPAL
+    - link "⌂ Principal" [ref=f2e10] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e11]: ⌂
+      - text: Principal
+    - generic [ref=f2e12]: COMERCIAL
+    - link "☰ Pedidos" [ref=f2e13] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e14]: ☰
+      - text: Pedidos
+    - generic [ref=f2e15]: CATÁLOGOS
+    - link "▦ Productos" [ref=f2e16] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e17]: ▦
+      - text: Productos
+    - link "♚ Clientes" [ref=f2e18] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e19]: ♚
+      - text: Clientes
+    - link "⚖ Proveedores" [ref=f2e20] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e21]: ⚖
+      - text: Proveedores
+    - generic [ref=f2e22]: ABASTECIMIENTO
+    - link "🛒 Compras" [ref=f2e23] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e24]: 🛒
+      - text: Compras
+    - generic [ref=f2e25]: ALMACÉN
+    - link "▤ Inventario de almacén" [ref=f2e26] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e27]: ▤
+      - text: Inventario de almacén
+    - link "≡ Registro de inventario" [ref=f2e28] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e29]: ≡
+      - text: Registro de inventario
+    - generic [ref=f2e30]: PRODUCCIÓN
+    - link "□ Planes y órdenes (PMP)" [ref=f2e31] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e32]: □
+      - text: Planes y órdenes (PMP)
+    - link "▤ Inventario de producción" [ref=f2e33] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e34]: ▤
+      - text: Inventario de producción
+    - link "≡ Registros de producción" [ref=f2e35] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e36]: ≡
+      - text: Registros de producción
+    - generic [ref=f2e37]: RECURSOS HUMANOS
+    - link "♕ Trabajadores" [ref=f2e38] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e39]: ♕
+      - text: Trabajadores
+    - generic [ref=f2e40]: ADMINISTRACIÓN
+    - link "⚙ Gestión de usuarios" [ref=f2e41] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e42]: ⚙
+      - text: Gestión de usuarios
+    - generic [ref=f2e43]: ANÁLISIS
+    - link "▥ Reportes" [ref=f2e44] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e45]: ▥
+      - text: Reportes
+    - link "⇥ Salir" [ref=f2e47] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e48]: ⇥
+      - text: Salir
+  - generic [ref=f2e49]:
+    - banner [ref=f2e50]:
+      - generic [ref=f2e51]:
+        - heading "Principal" [level=1] [ref=f2e52]
+        - generic [ref=f2e53]: Vista en preparación
+      - generic [ref=f2e54]:
+        - generic [ref=f2e55]: Conectando con el backend…
+        - button "Actualizar datos" [ref=f2e56] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f2e57]: ↻
+        - generic [ref=f2e59]:
+          - generic [ref=f2e60]: RA
+          - generic [ref=f2e61]:
+            - strong [ref=f2e62]: ROBERTO ALEXI CLEMENTE CEPEDA
+            - text: ADMIN
+    - main [ref=f2e63]:
+      - generic [ref=f2e64]:
+        - generic [ref=f2e71]:
+          - heading "Centro de Operaciones de Planta" [level=2] [ref=f2e72]
+          - paragraph [ref=f2e73]: Sistema integral para la fabricación y control metalmecánico de HRG Construmet.
+        - generic [ref=f2e77]:
+          - strong [ref=f2e78]: Módulos operativos en línea
+          - paragraph [ref=f2e79]: La pantalla de inicio se mantiene limpia sin indicadores simulados. Puedes navegar directamente a los módulos operativos desde la barra lateral o mediante los accesos directos inferiores.
+        - generic [ref=f2e80]:
+          - generic [ref=f2e81] [cursor=pointer]:
+            - generic [ref=f2e82]: Catálogo y BOM
+            - generic [ref=f2e90]: Productos
+            - generic [ref=f2e91]: Estructuras y tiempos estándar
+          - generic [ref=f2e93] [cursor=pointer]:
+            - generic [ref=f2e94]: Control de Stock
+            - generic [ref=f2e99]: Almacén
+            - generic [ref=f2e100]: Materia prima y kardex oficial
+          - generic [ref=f2e102] [cursor=pointer]:
+            - generic [ref=f2e103]: Programación de Planta
+            - generic [ref=f2e108]: Producción
+            - generic [ref=f2e109]: Órdenes maestras y avances

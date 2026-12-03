@@ -1,0 +1,20 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e6]:
+    - generic [ref=f1e7]: HG
+    - generic [ref=f1e9]:
+      - text: HRG Construmet
+      - generic [ref=f1e10]: ERP de Gestion de Planta
+  - generic [ref=f1e18]:
+    - heading "Iniciar sesión" [level=2] [ref=f1e19]
+    - generic [ref=f1e20]:
+      - generic [ref=f1e21]:
+        - generic [ref=f1e22]: Usuario
+        - textbox "Usuario" [ref=f1e23]:
+          - /placeholder: admin
+          - text: Roberto Clemente
+      - generic [ref=f1e24]:
+        - generic [ref=f1e25]: Contraseña
+        - textbox "Contraseña" [ref=f1e26]:
+          - /placeholder: ••••••••
+          - text: "005310110"
+      - button "Ingresar" [ref=f1e27] [cursor=pointer]

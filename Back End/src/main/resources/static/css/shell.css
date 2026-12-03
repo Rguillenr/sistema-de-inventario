@@ -1,0 +1,280 @@
+/* Login and application shell. */
+/* =========================================================
+   LOGIN
+   ========================================================= */
+.login-shell {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+}
+
+@media (max-width: 860px) {
+    .login-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .login-visual {
+        display: none;
+    }
+}
+
+.login-visual {
+    position: relative;
+    background: var(--ink);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 48px;
+}
+
+.login-visual .blueprint-grid {
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+    background-size: 34px 34px;
+}
+
+.login-visual .glow {
+    position: absolute;
+    width: 620px;
+    height: 620px;
+    right: -220px;
+    bottom: -260px;
+    background: radial-gradient(circle, rgba(226, 163, 59, 0.16), transparent 65%);
+}
+
+.login-brand {
+    position: relative;
+    z-index: 1;
+    color: var(--paper);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.login-brand .mark {
+    width: 38px;
+    height: 38px;
+    border: 2px solid var(--amber);
+    display: grid;
+    place-items: center;
+    font-family: var(--font-head);
+    font-weight: 700;
+    transform: rotate(45deg);
+}
+
+.login-brand .mark span {
+    transform: rotate(-45deg);
+    font-size: 15px;
+}
+
+.login-brand .name {
+    font-family: var(--font-head);
+    font-weight: 600;
+    font-size: 18px;
+    letter-spacing: 0.01em;
+}
+
+.login-brand .name small {
+    display: block;
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 11.5px;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 0.03em;
+}
+
+.login-crate {
+    position: relative;
+    z-index: 1;
+    color: rgba(255, 255, 255, 0.86);
+    max-width: 420px;
+}
+
+.login-crate svg {
+    width: 100%;
+    height: auto;
+    margin-bottom: 28px;
+}
+
+.login-crate h1 {
+    font-family: var(--font-head);
+    font-size: 27px;
+    line-height: 1.28;
+    font-weight: 600;
+    margin: 0 0 10px;
+    color: var(--paper);
+}
+
+.login-crate p {
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.58);
+    margin: 0;
+}
+
+.login-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+    background: var(--paper);
+}
+
+.login-form-wrap {
+    width: 100%;
+    max-width: 360px;
+}
+
+.login-form-wrap .mobile-brand {
+    display: none;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+@media (max-width: 860px) {
+    .login-form-wrap .mobile-brand {
+        display: flex;
+    }
+}
+
+.login-form-wrap .mobile-brand .mark {
+    width: 32px;
+    height: 32px;
+    border: 2px solid var(--amber);
+    display: grid;
+    place-items: center;
+    transform: rotate(45deg);
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.login-form-wrap .mobile-brand .mark span {
+    transform: rotate(-45deg);
+}
+
+.login-form-wrap .mobile-brand strong {
+    font-family: var(--font-head);
+}
+
+.login-form-wrap h2 {
+    font-family: var(--font-head);
+    font-size: 23px;
+    font-weight: 600;
+    margin: 0 0 6px;
+}
+
+.login-form-wrap > p.lede {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin: 0 0 28px;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+.field label {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+}
+
+.field input {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1.5px solid var(--line);
+    border-radius: var(--radius-sm);
+    font-size: 14.5px;
+    font-family: inherit;
+    background: var(--paper);
+    transition: border-color .15s ease;
+}
+
+.field input:focus {
+    border-color: var(--blueprint);
+}
+
+.field-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: -6px 0 22px;
+}
+
+.field-row label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.field-row a {
+    font-size: 13px;
+    color: var(--blueprint);
+    font-weight: 600;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    font-size: 14.5px;
+    padding: 12px 18px;
+    transition: background .15s ease, transform .1s ease;
+}
+
+.btn-primary {
+    background: var(--blueprint);
+    color: var(--paper);
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background: var(--blueprint-dark);
+}
+
+.btn-primary:active {
+    transform: scale(0.99);
+}
+
+.login-error {
+    display: none;
+    background: var(--danger-bg);
+    color: var(--danger);
+    font-size: 13px;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    margin-bottom: 16px;
+}
+
+.login-error.show {
+    display: block;
+}
+
+.login-demo-hint {
+    margin-top: 22px;
+    font-size: 12.5px;
+    color: var(--text-soft);
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+}
+
+.login-demo-hint code {
+    background: var(--concrete);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+

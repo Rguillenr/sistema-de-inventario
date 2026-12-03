@@ -1,0 +1,797 @@
+- generic [ref=f2e2]:
+  - complementary [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - generic [ref=f2e5]: HRG
+      - generic [ref=f2e7]:
+        - strong [ref=f2e8]: HRG Construmet
+        - text: Gestión de planta
+    - generic [ref=f2e9]: PRINCIPAL
+    - link "⌂ Principal" [ref=f2e10] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e11]: ⌂
+      - text: Principal
+    - generic [ref=f2e12]: COMERCIAL
+    - link "☰ Pedidos" [ref=f2e13] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e14]: ☰
+      - text: Pedidos
+    - generic [ref=f2e15]: CATÁLOGOS
+    - link "▦ Productos" [ref=f2e16] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e17]: ▦
+      - text: Productos
+    - link "♚ Clientes" [ref=f2e18] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e19]: ♚
+      - text: Clientes
+    - link "⚖ Proveedores" [ref=f2e20] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e21]: ⚖
+      - text: Proveedores
+    - generic [ref=f2e22]: ABASTECIMIENTO
+    - link "🛒 Compras" [ref=f2e23] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e24]: 🛒
+      - text: Compras
+    - generic [ref=f2e25]: ALMACÉN
+    - link "▤ Inventario de almacén" [active] [ref=f2e26] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e27]: ▤
+      - text: Inventario de almacén
+    - link "≡ Registro de inventario" [ref=f2e28] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e29]: ≡
+      - text: Registro de inventario
+    - generic [ref=f2e30]: PRODUCCIÓN
+    - link "□ Planes y órdenes (PMP)" [ref=f2e31] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e32]: □
+      - text: Planes y órdenes (PMP)
+    - link "▤ Inventario de producción" [ref=f2e33] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e34]: ▤
+      - text: Inventario de producción
+    - link "≡ Registros de producción" [ref=f2e35] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e36]: ≡
+      - text: Registros de producción
+    - generic [ref=f2e37]: RECURSOS HUMANOS
+    - link "♕ Trabajadores" [ref=f2e38] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e39]: ♕
+      - text: Trabajadores
+    - generic [ref=f2e40]: ADMINISTRACIÓN
+    - link "⚙ Gestión de usuarios" [ref=f2e41] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e42]: ⚙
+      - text: Gestión de usuarios
+    - generic [ref=f2e43]: ANÁLISIS
+    - link "▥ Reportes" [ref=f2e44] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e45]: ▥
+      - text: Reportes
+    - link "⇥ Salir" [ref=f2e47] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=f2e48]: ⇥
+      - text: Salir
+  - generic [ref=f2e49]:
+    - banner [ref=f2e50]:
+      - generic [ref=f2e51]:
+        - heading "Almacén e Inventario General" [level=1] [ref=f2e5427]
+        - generic [ref=f2e53]: Materia prima, suministros y kardex oficial de movimientos
+      - generic [ref=f2e54]:
+        - generic [ref=f2e55]: Backend Conectado (MySQL 8.4)
+        - button "Actualizar datos" [ref=f2e56] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f2e57]: ↻
+        - generic [ref=f2e59]:
+          - generic [ref=f2e60]: RA
+          - generic [ref=f2e61]:
+            - strong [ref=f2e62]: ROBERTO ALEXI CLEMENTE CEPEDA
+            - text: ADMIN
+    - main [ref=f2e63]:
+      - generic [ref=f2e64]:
+        - generic [ref=f2e5428]:
+          - generic [ref=f2e5434]:
+            - heading "Almacén e Inventario General" [level=2] [ref=f2e5435]
+            - paragraph [ref=f2e5436]: Control oficial de existencias, clasificación por familia y kardex transaccional.
+          - button "+ Nuevo artículo" [ref=f2e5437] [cursor=pointer]
+        - generic [ref=f2e5438]:
+          - button "Todos" [ref=f2e5439] [cursor=pointer]
+          - button "Materia Prima" [ref=f2e5440] [cursor=pointer]
+          - button "Pintura" [ref=f2e5441] [cursor=pointer]
+          - button "Ensamblaje" [ref=f2e5442] [cursor=pointer]
+          - combobox "Filtrar por familia" [ref=f2e5443]:
+            - option "Todas las familias" [selected]
+            - option "ACEROS"
+            - option "CONSUMIBLES"
+            - option "ELÉCTRICO"
+            - option "ENSAMBLAJE"
+            - option "EPP"
+            - option "FERRETERÍA"
+            - option "HERRAMIENTAS"
+            - option "HIDRÁULICA Y NEUMÁTICA"
+            - option "MANTENIMIENTO MECÁNICO"
+            - option "OTROS"
+            - option "PINTURA"
+            - option "PRODUCTO EN PROCESO"
+            - option "PRODUCTO TERMINADO"
+            - option "QUÍMICOS Y SELLANTES"
+            - option "SIN FAMILIA"
+            - option "SOLDADURA"
+          - combobox "Filtrar por categoría" [ref=f2e5444]:
+            - option "Todas las categorías" [selected]
+            - option "ABRAZADERA"
+            - option "ACCESORIO"
+            - option "ACCESORIOS"
+            - option "ACOPLE"
+            - option "ALAMBRE"
+            - option "BISAGRA"
+            - option "BOMBEADOS"
+            - option "BROCA"
+            - option "CABEZALES"
+            - option "CAJAS DE CAMBIO"
+            - option "CAJAS DE CONTROL"
+            - option "CASQUILLO"
+            - option "CHAPA"
+            - option "CHUMACERA"
+            - option "CINTA"
+            - option "CODO"
+            - option "CONECTOR"
+            - option "CONO"
+            - option "CONSUMIBLES"
+            - option "COSTO INDIRECTO"
+            - option "DADOS"
+            - option "DIFUSORES"
+            - option "DISCO"
+            - option "ENCHUFE"
+            - option "EPPS"
+            - option "FAJA"
+            - option "FILM"
+            - option "GARRUCHA"
+            - option "GRASERAS"
+            - option "HELICE"
+            - option "HIDROLAVADORAS"
+            - option "INDUCIDO"
+            - option "JEBE-FRENO"
+            - option "KIT"
+            - option "LLAVES"
+            - option "MANGUERA"
+            - option "MANO DE OBRA"
+            - option "MANOMETRO"
+            - option "METALES"
+            - option "MOLINO"
+            - option "MOTOREDUCTORES"
+            - option "MOTORES"
+            - option "NUECES"
+            - option "PERNERIA"
+            - option "PH"
+            - option "PINTURA"
+            - option "PISTOLA DE AIRE"
+            - option "POLEA"
+            - option "PRENSAESTOPA"
+            - option "PRESINTO"
+            - option "PRESOSTATO"
+            - option "PUNTAS"
+            - option "RESORTES"
+            - option "RODAJES"
+            - option "RODAMIENTO"
+            - option "ROLLO"
+            - option "RUEDA"
+            - option "SERVICIO"
+            - option "SIERRA"
+            - option "SIKA"
+            - option "SILICONA"
+            - option "SOLDADUR"
+            - option "SPRAY"
+            - option "TARUGOS"
+            - option "TEE"
+            - option "TERMINALES"
+            - option "TIZAS"
+            - option "TOBERAS"
+            - option "TORNILLO"
+            - option "TRAPO"
+            - option "VALVULA"
+            - option "VENTILACION"
+          - combobox "Filtrar por subcategoría" [ref=f2e5445]:
+            - option "Todas las subcategorías" [selected]
+            - option "1 TN"
+            - option "1 TON"
+            - option "1/2 TON"
+            - option "2 MM"
+            - option "3 VELOCIDADES"
+            - option "4 VELOCIDADES"
+            - option "5 VELOCIDADES"
+            - option "ABRAZADERA"
+            - option "ACOPLE"
+            - option "AEROSOL"
+            - option "ALAMBRE"
+            - option "ALIVIO"
+            - option "ALIVIO/ARGOLLA"
+            - option "ALTA PRESIÓN"
+            - option "ANCLAJE"
+            - option "ANILLO PLANO"
+            - option "ANILLO PRESION"
+            - option "AUTOPERFORANTE"
+            - option "BÁSICA"
+            - option "BISAGRA"
+            - option "BOTELLON"
+            - option "BROCA"
+            - option "CARETA"
+            - option "CARTUCHO"
+            - option "CASCO"
+            - option "CASQUILLO"
+            - option "CHAVITO"
+            - option "CHECK"
+            - option "CHUMACERA"
+            - option "CINTA"
+            - option "COCHE"
+            - option "CODO"
+            - option "COMPRESORA"
+            - option "CON FRENO"
+            - option "CONECTOR"
+            - option "CONECTORES"
+            - option "CONO"
+            - option "D / OJO"
+            - option "DADOS"
+            - option "DIFUSORES"
+            - option "DISCO"
+            - option "DOBLE"
+            - option "ELÉCTRICA 1500 W"
+            - option "ELÉCTRICA 1800 W"
+            - option "EMPALME"
+            - option "ESMALTE"
+            - option "FAJA A"
+            - option "FAJA B"
+            - option "FILM"
+            - option "FILTRO"
+            - option "GASOLINA 7 HP"
+            - option "GRASERAS"
+            - option "GUANTE"
+            - option "HELICE"
+            - option "INDUCIDO ROTOR DE MOTOR"
+            - option "INDUSTRIAL"
+            - option "JUEGO DE PISTOLA DE AIRE"
+            - option "JUEGO DE PUNTAS"
+            - option "KEPLER"
+            - option "LENTES"
+            - option "LIMPIADOR"
+            - option "LLAVES"
+            - option "LUNAS"
+            - option "MANDIL"
+            - option "MANGAS"
+            - option "MANGUERA"
+            - option "MANOMETRO"
+            - option "MENNEKES"
+            - option "MICA"
+            - option "MOLINO"
+            - option "MOTOR ELÉCTRICO"
+            - option "MOTOR GASOLINERO"
+            - option "NIPLE"
+            - option "NUECES"
+            - option "PASADORES"
+            - option "PERNERIA"
+            - option "PERNO M12x"
+            - option "PERNO M16x"
+            - option "POLEA"
+            - option "PRENSA HIDRAULICA"
+            - option "PRENSAESTOPA"
+            - option "PRESINTO DE SEGURIDAD"
+            - option "PRESOSTATO"
+            - option "PRESOSTATO / INTERRUPTOR DE"
+            - option "PRISIONERO"
+            - option "PROTECCIÓN TÉRMICA"
+            - option "PROTECTOR"
+            - option "PULMON"
+            - option "REDUCTORA 2:1"
+            - option "REDUCTORA 3:1"
+            - option "RELACIÓN 10:1"
+            - option "RELACIÓN 15:1"
+            - option "RELACIÓN 20:1"
+            - option "RELACIÓN 25:1"
+            - option "RELACIÓN 30:1"
+            - option "RELACIÓN 35:1"
+            - option "RELACIÓN 40:1"
+            - option "RELACIÓN 45:1"
+            - option "RELACIÓN 50:1"
+            - option "RELACIÓN 60:1"
+            - option "RESPIRADOR"
+            - option "RODAJES"
+            - option "RODILLERA"
+            - option "ROLLO"
+            - 'option "ROLLO # 14 THW"'
+            - option "SIKA BOOM"
+            - option "SILICONA"
+            - option "SIN FRENO"
+            - option "SOLDADUR"
+            - option "SPRAY"
+            - option "TAPON"
+            - option "TARUGOS"
+            - option "TEE"
+            - option "TEE DE BRONCE"
+            - option "TERMINAL ESPIGA HIDRAULICO"
+            - option "TIZAS"
+            - option "TOBERAS"
+            - option "TRAJE"
+            - option "TRAPO"
+            - option "TROMMPO"
+            - option "TROPICAL"
+            - option "TUERCA"
+            - option "TUERCA M"
+            - option "TUERCA M12x"
+            - option "TUERCA M16x"
+            - option "UÑA"
+            - option "VENTILADOR"
+            - option "ZAPATOS"
+          - button "Almacén General" [ref=f2e5446] [cursor=pointer]
+          - searchbox "Buscar por código, nombre o categoría…" [ref=f2e5447]
+        - generic [ref=f2e5448]:
+          - heading "Existencias en almacén (792 artículos totales)" [level=3] [ref=f2e5450]
+          - table [ref=f2e5452]:
+            - rowgroup [ref=f2e5453]:
+              - row [ref=f2e5454]:
+                - columnheader "Código" [ref=f2e5455]
+                - columnheader "Artículo" [ref=f2e5456]
+                - columnheader "Tipo" [ref=f2e5457]
+                - columnheader "Familia / Categoria / Subcategoria" [ref=f2e5458]
+                - columnheader "Stock Actual" [ref=f2e5459]
+                - columnheader "Mínimo" [ref=f2e5460]
+                - columnheader "Estado Stock" [ref=f2e5461]
+                - columnheader "Costo Unitario" [ref=f2e5462]
+                - columnheader "Acciones" [ref=f2e5463]
+            - rowgroup [ref=f2e5464]:
+              - row [ref=f2e5465]:
+                - cell [ref=f2e5466]:
+                  - strong [ref=f2e5467]: PRD0199
+                - cell [ref=f2e5468]:
+                  - button "´POLEA 2 x 2A" [ref=f2e5469] [cursor=pointer]
+                - cell "ALMACEN" [ref=f2e5470]
+                - cell "OTROS POLEA POLEA" [ref=f2e5472]:
+                  - text: OTROS
+                  - generic [ref=f2e5473]: POLEA
+                  - generic [ref=f2e5474]: POLEA
+                - cell [ref=f2e5475]:
+                  - strong [ref=f2e5476]: 1,001
+                  - text: UND
+                - cell "0 UND" [ref=f2e5477]
+                - cell "Normal" [ref=f2e5478]
+                - cell "S/ 0.00" [ref=f2e5480]
+                - cell [ref=f2e5481]:
+                  - button "Movimiento" [ref=f2e5482] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5483] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5484] [cursor=pointer]
+                  - button "Editar" [ref=f2e5485] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5486] [cursor=pointer]
+              - row [ref=f2e5487]:
+                - cell [ref=f2e5488]:
+                  - strong [ref=f2e5489]: AB-14
+                - cell [ref=f2e5490]:
+                  - button "ABRAZADERA 1/4\"" [ref=f2e5491] [cursor=pointer]
+                - cell "ALMACEN" [ref=f2e5492]
+                - cell "SIN FAMILIA ACCESORIOS —" [ref=f2e5494]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5495]: ACCESORIOS
+                  - generic [ref=f2e5496]: —
+                - cell [ref=f2e5497]:
+                  - strong [ref=f2e5498]: 1,001
+                  - text: NIU
+                - cell "10 NIU" [ref=f2e5499]
+                - cell "Normal" [ref=f2e5500]
+                - cell "S/ 0.30" [ref=f2e5502]
+                - cell [ref=f2e5503]:
+                  - button "Movimiento" [ref=f2e5504] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5505] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5506] [cursor=pointer]
+                  - button "Editar" [ref=f2e5507] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5508] [cursor=pointer]
+              - row [ref=f2e5509]:
+                - cell [ref=f2e5510]:
+                  - strong [ref=f2e5511]: PRD0002
+                - cell [ref=f2e5512]:
+                  - button "ABRAZADERA TIPO GUSANO" [ref=f2e5513] [cursor=pointer]
+                - cell "ALMACEN" [ref=f2e5514]
+                - cell "FERRETERÍA ABRAZADERA ABRAZADERA" [ref=f2e5516]:
+                  - text: FERRETERÍA
+                  - generic [ref=f2e5517]: ABRAZADERA
+                  - generic [ref=f2e5518]: ABRAZADERA
+                - cell [ref=f2e5519]:
+                  - strong [ref=f2e5520]: 1,001
+                  - text: UND
+                - cell "1 UND" [ref=f2e5521]
+                - cell "Normal" [ref=f2e5522]
+                - cell "S/ 0.00" [ref=f2e5524]
+                - cell [ref=f2e5525]:
+                  - button "Movimiento" [ref=f2e5526] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5527] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5528] [cursor=pointer]
+                  - button "Editar" [ref=f2e5529] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5530] [cursor=pointer]
+              - row [ref=f2e5531]:
+                - cell [ref=f2e5532]:
+                  - strong [ref=f2e5533]: PRD0001
+                - cell [ref=f2e5534]:
+                  - button "ABRAZADERA TIPO T" [ref=f2e5535] [cursor=pointer]
+                - cell "ALMACEN" [ref=f2e5536]
+                - cell "FERRETERÍA ABRAZADERA ABRAZADERA" [ref=f2e5538]:
+                  - text: FERRETERÍA
+                  - generic [ref=f2e5539]: ABRAZADERA
+                  - generic [ref=f2e5540]: ABRAZADERA
+                - cell [ref=f2e5541]:
+                  - strong [ref=f2e5542]: 1,001
+                  - text: UND
+                - cell "0 UND" [ref=f2e5543]
+                - cell "Normal" [ref=f2e5544]
+                - cell "S/ 0.00" [ref=f2e5546]
+                - cell [ref=f2e5547]:
+                  - button "Movimiento" [ref=f2e5548] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5549] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5550] [cursor=pointer]
+                  - button "Editar" [ref=f2e5551] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5552] [cursor=pointer]
+              - row [ref=f2e5553]:
+                - cell [ref=f2e5554]:
+                  - strong [ref=f2e5555]: ACC-PLSM
+                - cell [ref=f2e5556]:
+                  - button "ACCESORIOS CORTE PLASMA CNC" [ref=f2e5557] [cursor=pointer]
+                - cell "ALMACEN" [ref=f2e5558]
+                - cell "SIN FAMILIA CONSUMIBLES —" [ref=f2e5560]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5561]: CONSUMIBLES
+                  - generic [ref=f2e5562]: —
+                - cell [ref=f2e5563]:
+                  - strong [ref=f2e5564]: 1,001
+                  - text: NIU
+                - cell "3 NIU" [ref=f2e5565]
+                - cell "Normal" [ref=f2e5566]
+                - cell "S/ 90.00" [ref=f2e5568]
+                - cell [ref=f2e5569]:
+                  - button "Movimiento" [ref=f2e5570] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5571] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5572] [cursor=pointer]
+                  - button "Editar" [ref=f2e5573] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5574] [cursor=pointer]
+              - row [ref=f2e5575]:
+                - cell [ref=f2e5576]:
+                  - strong [ref=f2e5577]: ACT-1030W
+                - cell [ref=f2e5578]:
+                  - button "ACEITE 10W-30" [ref=f2e5579] [cursor=pointer]
+                - cell "ALMACEN" [ref=f2e5580]
+                - cell "SIN FAMILIA CONSUMIBLES —" [ref=f2e5582]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5583]: CONSUMIBLES
+                  - generic [ref=f2e5584]: —
+                - cell [ref=f2e5585]:
+                  - strong [ref=f2e5586]: 1,001
+                  - text: NIU
+                - cell "0 NIU" [ref=f2e5587]
+                - cell "Normal" [ref=f2e5588]
+                - cell "S/ 20.00" [ref=f2e5590]
+                - cell [ref=f2e5591]:
+                  - button "Movimiento" [ref=f2e5592] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5593] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5594] [cursor=pointer]
+                  - button "Editar" [ref=f2e5595] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5596] [cursor=pointer]
+              - row [ref=f2e5597]:
+                - cell [ref=f2e5598]:
+                  - strong [ref=f2e5599]: PRD0003
+                - cell [ref=f2e5600]:
+                  - button "ACOPLE RAPIDO HEMBRA 1/4 NPT (MANGUERA DE AIRE )" [ref=f2e5601] [cursor=pointer]
+                - cell "ALMACEN" [ref=f2e5602]
+                - cell "FERRETERÍA ACOPLE ACOPLE" [ref=f2e5604]:
+                  - text: FERRETERÍA
+                  - generic [ref=f2e5605]: ACOPLE
+                  - generic [ref=f2e5606]: ACOPLE
+                - cell [ref=f2e5607]:
+                  - strong [ref=f2e5608]: 1,001
+                  - text: UND
+                - cell "0 UND" [ref=f2e5609]
+                - cell "Normal" [ref=f2e5610]
+                - cell "S/ 0.00" [ref=f2e5612]
+                - cell [ref=f2e5613]:
+                  - button "Movimiento" [ref=f2e5614] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5615] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5616] [cursor=pointer]
+                  - button "Editar" [ref=f2e5617] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5618] [cursor=pointer]
+              - row [ref=f2e5619]:
+                - cell [ref=f2e5620]:
+                  - strong [ref=f2e5621]: TUERC-ADAP-CAB-10HP
+                - cell [ref=f2e5622]:
+                  - button "ADAPTACIÓN DE ESPIGA A TUERCA DE CABEZAL" [ref=f2e5623] [cursor=pointer]
+                - cell "SERVICIO" [ref=f2e5624]
+                - cell "SIN FAMILIA SERVICIO —" [ref=f2e5626]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5627]: SERVICIO
+                  - generic [ref=f2e5628]: —
+                - cell [ref=f2e5629]:
+                  - strong [ref=f2e5630]: 1,001
+                  - text: NIU
+                - cell "0 NIU" [ref=f2e5631]
+                - cell "Normal" [ref=f2e5632]
+                - cell "S/ 20.00" [ref=f2e5634]
+                - cell [ref=f2e5635]:
+                  - button "Movimiento" [ref=f2e5636] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5637] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5638] [cursor=pointer]
+                  - button "Editar" [ref=f2e5639] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5640] [cursor=pointer]
+              - row [ref=f2e5641]:
+                - cell [ref=f2e5642]:
+                  - strong [ref=f2e5643]: PRD0234
+                - cell [ref=f2e5644]:
+                  - button "AEROSOL MULTIUSOS WD-40" [ref=f2e5645] [cursor=pointer]
+                - cell "ALMACEN" [ref=f2e5646]
+                - cell "OTROS SPRAY AEROSOL" [ref=f2e5648]:
+                  - text: OTROS
+                  - generic [ref=f2e5649]: SPRAY
+                  - generic [ref=f2e5650]: AEROSOL
+                - cell [ref=f2e5651]:
+                  - strong [ref=f2e5652]: 1,001
+                  - text: UND
+                - cell "0 UND" [ref=f2e5653]
+                - cell "Normal" [ref=f2e5654]
+                - cell "S/ 0.00" [ref=f2e5656]
+                - cell [ref=f2e5657]:
+                  - button "Movimiento" [ref=f2e5658] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5659] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5660] [cursor=pointer]
+                  - button "Editar" [ref=f2e5661] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5662] [cursor=pointer]
+              - row [ref=f2e5663]:
+                - cell [ref=f2e5664]:
+                  - strong [ref=f2e5665]: PRD0004
+                - cell [ref=f2e5666]:
+                  - button "ALAMBRE SOLIDO 15 KG" [ref=f2e5667] [cursor=pointer]
+                - cell "ALMACEN" [ref=f2e5668]
+                - cell "SOLDADURA ALAMBRE ALAMBRE" [ref=f2e5670]:
+                  - text: SOLDADURA
+                  - generic [ref=f2e5671]: ALAMBRE
+                  - generic [ref=f2e5672]: ALAMBRE
+                - cell [ref=f2e5673]:
+                  - strong [ref=f2e5674]: 1,001
+                  - text: UND
+                - cell "0 UND" [ref=f2e5675]
+                - cell "Normal" [ref=f2e5676]
+                - cell "S/ 0.00" [ref=f2e5678]
+                - cell [ref=f2e5679]:
+                  - button "Movimiento" [ref=f2e5680] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5681] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5682] [cursor=pointer]
+                  - button "Editar" [ref=f2e5683] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5684] [cursor=pointer]
+              - row [ref=f2e5685]:
+                - cell [ref=f2e5686]:
+                  - strong [ref=f2e5687]: COST-ALQ
+                - cell [ref=f2e5688]:
+                  - button "ALQUILER DE LOCAL" [ref=f2e5689] [cursor=pointer]
+                - cell "ALMACEN" [ref=f2e5690]
+                - cell "SIN FAMILIA COSTO INDIRECTO —" [ref=f2e5692]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5693]: COSTO INDIRECTO
+                  - generic [ref=f2e5694]: —
+                - cell [ref=f2e5695]:
+                  - strong [ref=f2e5696]: 1,001
+                  - text: NIU
+                - cell "0 NIU" [ref=f2e5697]
+                - cell "Normal" [ref=f2e5698]
+                - cell "S/ 250.00" [ref=f2e5700]
+                - cell [ref=f2e5701]:
+                  - button "Movimiento" [ref=f2e5702] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5703] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5704] [cursor=pointer]
+                  - button "Editar" [ref=f2e5705] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5706] [cursor=pointer]
+              - row [ref=f2e5707]:
+                - cell [ref=f2e5708]:
+                  - strong [ref=f2e5709]: PRD0113
+                - cell [ref=f2e5710]:
+                  - button "ANCJAJE D/EXPANSION TIPO ZINCADO 5/8 C/TUERCA" [ref=f2e5711] [cursor=pointer]
+                - cell "ALMACEN" [ref=f2e5712]
+                - cell "FERRETERÍA PERNERIA ANCLAJE" [ref=f2e5714]:
+                  - text: FERRETERÍA
+                  - generic [ref=f2e5715]: PERNERIA
+                  - generic [ref=f2e5716]: ANCLAJE
+                - cell [ref=f2e5717]:
+                  - strong [ref=f2e5718]: 1,001
+                  - text: UND
+                - cell "0 UND" [ref=f2e5719]
+                - cell "Normal" [ref=f2e5720]
+                - cell "S/ 0.00" [ref=f2e5722]
+                - cell [ref=f2e5723]:
+                  - button "Movimiento" [ref=f2e5724] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5725] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5726] [cursor=pointer]
+                  - button "Editar" [ref=f2e5727] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5728] [cursor=pointer]
+              - row [ref=f2e5729]:
+                - cell [ref=f2e5730]:
+                  - strong [ref=f2e5731]: ANG-11218
+                - cell [ref=f2e5732]:
+                  - button "ANGULO 1 1/2\" X 1/8\"" [ref=f2e5733] [cursor=pointer]
+                - cell "MATERIA_PRIMA" [ref=f2e5734]
+                - cell "SIN FAMILIA METALES —" [ref=f2e5736]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5737]: METALES
+                  - generic [ref=f2e5738]: —
+                - cell [ref=f2e5739]:
+                  - strong [ref=f2e5740]: 1,001
+                  - text: MTR
+                - cell "11 MTR" [ref=f2e5741]
+                - cell "Normal" [ref=f2e5742]
+                - cell "S/ 37.50" [ref=f2e5744]
+                - cell [ref=f2e5745]:
+                  - button "Movimiento" [ref=f2e5746] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5747] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5748] [cursor=pointer]
+                  - button "Editar" [ref=f2e5749] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5750] [cursor=pointer]
+              - row [ref=f2e5751]:
+                - cell [ref=f2e5752]:
+                  - strong [ref=f2e5753]: ANG-112316
+                - cell [ref=f2e5754]:
+                  - button "ANGULO 1 1/2\" X 3/16\"" [ref=f2e5755] [cursor=pointer]
+                - cell "MATERIA_PRIMA" [ref=f2e5756]
+                - cell "SIN FAMILIA METALES —" [ref=f2e5758]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5759]: METALES
+                  - generic [ref=f2e5760]: —
+                - cell [ref=f2e5761]:
+                  - strong [ref=f2e5762]: 1,001
+                  - text: MTR
+                - cell "7 MTR" [ref=f2e5763]
+                - cell "Normal" [ref=f2e5764]
+                - cell "S/ 69.00" [ref=f2e5766]
+                - cell [ref=f2e5767]:
+                  - button "Movimiento" [ref=f2e5768] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5769] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5770] [cursor=pointer]
+                  - button "Editar" [ref=f2e5771] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5772] [cursor=pointer]
+              - row [ref=f2e5773]:
+                - cell [ref=f2e5774]:
+                  - strong [ref=f2e5775]: ANG-114316
+                - cell [ref=f2e5776]:
+                  - button "ANGULO 1 1/4\" X 3/16\"" [ref=f2e5777] [cursor=pointer]
+                - cell "MATERIA_PRIMA" [ref=f2e5778]
+                - cell "SIN FAMILIA METALES —" [ref=f2e5780]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5781]: METALES
+                  - generic [ref=f2e5782]: —
+                - cell [ref=f2e5783]:
+                  - strong [ref=f2e5784]: 1,001
+                  - text: MTR
+                - cell "0 MTR" [ref=f2e5785]
+                - cell "Normal" [ref=f2e5786]
+                - cell "S/ 53.41" [ref=f2e5788]
+                - cell [ref=f2e5789]:
+                  - button "Movimiento" [ref=f2e5790] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5791] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5792] [cursor=pointer]
+                  - button "Editar" [ref=f2e5793] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5794] [cursor=pointer]
+              - row [ref=f2e5795]:
+                - cell [ref=f2e5796]:
+                  - strong [ref=f2e5797]: ANG-118
+                - cell [ref=f2e5798]:
+                  - button "ANGULO 1\" X 1/8\"" [ref=f2e5799] [cursor=pointer]
+                - cell "MATERIA_PRIMA" [ref=f2e5800]
+                - cell "SIN FAMILIA METALES —" [ref=f2e5802]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5803]: METALES
+                  - generic [ref=f2e5804]: —
+                - cell [ref=f2e5805]:
+                  - strong [ref=f2e5806]: "991"
+                  - text: MTR
+                - cell "0 MTR" [ref=f2e5807]
+                - cell "Normal" [ref=f2e5808]
+                - cell "S/ 43.70" [ref=f2e5810]
+                - cell [ref=f2e5811]:
+                  - button "Movimiento" [ref=f2e5812] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5813] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5814] [cursor=pointer]
+                  - button "Editar" [ref=f2e5815] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5816] [cursor=pointer]
+              - row [ref=f2e5817]:
+                - cell [ref=f2e5818]:
+                  - strong [ref=f2e5819]: ANG-1316
+                - cell [ref=f2e5820]:
+                  - button "ANGULO 1\" X 3/16\"" [ref=f2e5821] [cursor=pointer]
+                - cell "MATERIA_PRIMA" [ref=f2e5822]
+                - cell "SIN FAMILIA METALES —" [ref=f2e5824]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5825]: METALES
+                  - generic [ref=f2e5826]: —
+                - cell [ref=f2e5827]:
+                  - strong [ref=f2e5828]: 1,001
+                  - text: MTR
+                - cell "0 MTR" [ref=f2e5829]
+                - cell "Normal" [ref=f2e5830]
+                - cell "S/ 34.00" [ref=f2e5832]
+                - cell [ref=f2e5833]:
+                  - button "Movimiento" [ref=f2e5834] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5835] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5836] [cursor=pointer]
+                  - button "Editar" [ref=f2e5837] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5838] [cursor=pointer]
+              - row [ref=f2e5839]:
+                - cell [ref=f2e5840]:
+                  - strong [ref=f2e5841]: ANG-21214
+                - cell [ref=f2e5842]:
+                  - button "ANGULO 2 1/2\" X 1/4\"" [ref=f2e5843] [cursor=pointer]
+                - cell "MATERIA_PRIMA" [ref=f2e5844]
+                - cell "SIN FAMILIA METALES —" [ref=f2e5846]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5847]: METALES
+                  - generic [ref=f2e5848]: —
+                - cell [ref=f2e5849]:
+                  - strong [ref=f2e5850]: 1,001
+                  - text: MTR
+                - cell "12 MTR" [ref=f2e5851]
+                - cell "Normal" [ref=f2e5852]
+                - cell "S/ 143.10" [ref=f2e5854]
+                - cell [ref=f2e5855]:
+                  - button "Movimiento" [ref=f2e5856] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5857] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5858] [cursor=pointer]
+                  - button "Editar" [ref=f2e5859] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5860] [cursor=pointer]
+              - row [ref=f2e5861]:
+                - cell [ref=f2e5862]:
+                  - strong [ref=f2e5863]: ANG-212316
+                - cell [ref=f2e5864]:
+                  - button "ANGULO 2 1/2\" X 3/16\"" [ref=f2e5865] [cursor=pointer]
+                - cell "MATERIA_PRIMA" [ref=f2e5866]
+                - cell "SIN FAMILIA METALES —" [ref=f2e5868]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5869]: METALES
+                  - generic [ref=f2e5870]: —
+                - cell [ref=f2e5871]:
+                  - strong [ref=f2e5872]: 1,001
+                  - text: MTR
+                - cell "0 MTR" [ref=f2e5873]
+                - cell "Normal" [ref=f2e5874]
+                - cell "S/ 115.00" [ref=f2e5876]
+                - cell [ref=f2e5877]:
+                  - button "Movimiento" [ref=f2e5878] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5879] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5880] [cursor=pointer]
+                  - button "Editar" [ref=f2e5881] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5882] [cursor=pointer]
+              - row [ref=f2e5883]:
+                - cell [ref=f2e5884]:
+                  - strong [ref=f2e5885]: ANG-21238
+                - cell [ref=f2e5886]:
+                  - button "ANGULO 2 1/2\" X 3/8\"" [ref=f2e5887] [cursor=pointer]
+                - cell "MATERIA_PRIMA" [ref=f2e5888]
+                - cell "SIN FAMILIA METALES —" [ref=f2e5890]:
+                  - text: SIN FAMILIA
+                  - generic [ref=f2e5891]: METALES
+                  - generic [ref=f2e5892]: —
+                - cell [ref=f2e5893]:
+                  - strong [ref=f2e5894]: 1,001
+                  - text: MTR
+                - cell "0 MTR" [ref=f2e5895]
+                - cell "Normal" [ref=f2e5896]
+                - cell "S/ 216.80" [ref=f2e5898]
+                - cell [ref=f2e5899]:
+                  - button "Movimiento" [ref=f2e5900] [cursor=pointer]
+                  - button "Entrega EPP / consumible" [ref=f2e5901] [cursor=pointer]
+                  - button "Kardex" [ref=f2e5902] [cursor=pointer]
+                  - button "Editar" [ref=f2e5903] [cursor=pointer]
+                  - button "Eliminar" [ref=f2e5904] [cursor=pointer]
+          - generic [ref=f2e5905]:
+            - generic [ref=f2e5906]:
+              - text: Mostrando página
+              - strong [ref=f2e5907]: "1"
+              - text: de
+              - strong [ref=f2e5908]: "40"
+              - text: (792 artículos)
+            - generic [ref=f2e5909]:
+              - generic [ref=f2e5910]: "Filas por página:"
+              - combobox "Filas por página:" [ref=f2e5911] [cursor=pointer]:
+                - option "10"
+                - option "20" [selected]
+                - option "50"
+              - button "Anterior" [disabled] [ref=f2e5912]
+              - generic [ref=f2e5913]: 1 / 40
+              - button "Siguiente" [ref=f2e5914] [cursor=pointer]
